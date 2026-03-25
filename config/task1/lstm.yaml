@@ -1,0 +1,17 @@
+data:
+  plain_path:  "data/plain.txt"
+  cipher_path: "data/cipher_00.txt"
+  seq_len:     100
+  batch_size:  64
+  train_ratio: 0.8
+
+model:
+  input_size:  53   
+  output_size: 53    
+  hidden_size: 512
+  num_layers:  2
+  embedding_dim: 64
+
+training:
+  epochs: 10
+  lr:     0.001
