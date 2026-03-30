@@ -76,7 +76,7 @@ def evaluate(model, dataloader, plain_idx, device, output_file):
             preds = torch.argmax(outputs, dim=-1)      
             all_preds.extend(preds.cpu().tolist())
             all_targets.extend(y.cpu().tolist())
-
+    
     os.makedirs("outputs/results", exist_ok=True)
     
     total_chars, correct_chars = 0, 0
@@ -133,6 +133,7 @@ def main(config_path, mode):
     if mode == "train" or mode == "both":
         os.makedirs("outputs/logs", exist_ok=True)
         os.makedirs("outputs/plots", exist_ok=True)
+        os.makedirs("outputs/models", exist_ok=True)
         wandb.init(
             project="INLP_Assignment3",
             name="task1_rnn",
@@ -140,21 +141,22 @@ def main(config_path, mode):
             dir="outputs/logs"
         )
         
-        # UPDATED: Lists to track both losses
         train_losses = []
         val_losses   = []
+        best_val_loss = float('inf') # Track best validation loss
         
-        # Load Training Data
+        # 1. Load 80% Training Data
         train_loader, cipher_vocab, plain_vocab, cipher_idx, plain_idx = get_dataloader(
             cipher_path = config["data"]["cipher_path"],
             plain_path  = config["data"]["plain_path"],
             seq_len     = config["data"]["seq_len"],
             batch_size  = config["data"]["batch_size"],
             split       = "train",
-            train_ratio = config["data"].get("train_ratio", 0.8)
+            train_ratio = config["data"].get("train_ratio", 0.8),
+            val_ratio   = config["data"].get("val_ratio", 0.1)
         )
 
-        # UPDATED: Load Validation Data (Using the "test" split as validation during training)
+        # 2. Load 10% Validation Data
         val_loader, _, _, _, _ = get_dataloader(
             cipher_path  = config["data"]["cipher_path"],
             plain_path   = config["data"]["plain_path"],
@@ -162,8 +164,9 @@ def main(config_path, mode):
             batch_size   = config["data"]["batch_size"],
             cipher_vocab = cipher_vocab, 
             plain_vocab  = plain_vocab,
-            split        = "test",
-            train_ratio  = config["data"].get("train_ratio", 0.8)
+            split        = "val",
+            train_ratio  = config["data"].get("train_ratio", 0.8),
+            val_ratio    = config["data"].get("val_ratio", 0.1)
         )
 
         print("cipher vocab size:", len(cipher_vocab))
@@ -239,6 +242,22 @@ def main(config_path, mode):
                 "train_loss": avg_train_loss,
                 "val_loss": avg_val_loss
             })
+            
+            # --- ONLY SAVE IF BEST MODEL ---
+            if avg_val_loss < best_val_loss:
+                best_val_loss = avg_val_loss
+                print(f"--> New best validation loss! Saving model...")
+                import time
+                for _ in range(5):
+                    try:
+                        torch.save(model.state_dict(), "outputs/models/rnn_model.pt")
+                        break
+                    except RuntimeError as e:
+                        print(f"File locked by Windows, retrying in 1s... ({e})")
+                        time.sleep(1)
+                with open("outputs/models/rnn_vocab.pkl", "wb") as f:
+                    pickle.dump({"cipher_vocab": cipher_vocab, "plain_vocab": plain_vocab,
+                                "cipher_idx": cipher_idx, "plain_idx": plain_idx}, f)
 
         # --- PLOTTING ---
         plt.figure(figsize=(8, 6))
@@ -253,21 +272,32 @@ def main(config_path, mode):
         plt.close()
         print("Loss plot saved to outputs/plots/task1_rnn_loss.png")
         
-        os.makedirs("outputs/models", exist_ok=True)
-        torch.save(model.state_dict(), "outputs/models/rnn_model.pt")
-
-        with open("outputs/models/rnn_vocab.pkl", "wb") as f:
-            pickle.dump({"cipher_vocab": cipher_vocab, "plain_vocab": plain_vocab,
-                        "cipher_idx": cipher_idx, "plain_idx": plain_idx}, f)
-
-        print("Model saved to outputs/models/rnn_model.pt")
-        print("Vocab saved to outputs/models/rnn_vocab.pkl")
+        hf_repo_id = config.get("hf_repo_id") or config.get("training", {}).get("hf_repo_id") or config.get("wandb", {}).get("hf_repo_id")
+        if hf_repo_id:
+            try:
+                from src.utils.hf_wandb import push_to_hub
+                print(f"Pushing best model and vocab to HuggingFace Hub: {hf_repo_id}")
+                push_to_hub("outputs/models/rnn_model.pt", hf_repo_id)
+                push_to_hub("outputs/models/rnn_vocab.pkl", hf_repo_id)
+            except Exception as e:
+                print(f"Failed to push to HuggingFace: {e}")
+                
         wandb.finish()
 
 
     if mode == "evaluate" or mode == "both":
+        def _resolve_path(local_path, hf_repo_id=None, hf_filename=None):
+            if os.path.isfile(local_path): return local_path
+            if hf_repo_id and hf_filename:
+                print(f"Local file not found. Downloading {hf_filename} from HuggingFace ({hf_repo_id})...")
+                from src.utils.hf_wandb import pull_from_hub
+                return pull_from_hub(hf_repo_id, hf_filename, local_dir=os.path.dirname(local_path))
+            raise FileNotFoundError(f"Missing file {local_path}.")
+            
+        hf_repo = config.get("hf_repo_id") or config.get("training", {}).get("hf_repo_id") or config.get("wandb", {}).get("hf_repo_id")
+        vocab_p = _resolve_path("outputs/models/rnn_vocab.pkl", hf_repo, "rnn_vocab.pkl")
        
-        with open("outputs/models/rnn_vocab.pkl", "rb") as f:
+        with open(vocab_p, "rb") as f:
             vocab_data = pickle.load(f)
             
         cipher_vocab = vocab_data["cipher_vocab"]
@@ -275,6 +305,7 @@ def main(config_path, mode):
         plain_idx    = vocab_data["plain_idx"]
         cipher_idx   = vocab_data["cipher_idx"]
 
+        # 3. Load final 10% Test Data for Evaluation
         dataloader, _, _, _, _ = get_dataloader(
             cipher_path  = config["data"]["cipher_path"],
             plain_path   = config["data"]["plain_path"],
@@ -283,7 +314,8 @@ def main(config_path, mode):
             cipher_vocab = cipher_vocab, 
             plain_vocab  = plain_vocab,
             split        = "test",
-            train_ratio  = config["data"].get("train_ratio", 0.8)
+            train_ratio  = config["data"].get("train_ratio", 0.8),
+            val_ratio    = config["data"].get("val_ratio", 0.1)
         )
 
         model = CustomRNN(
@@ -293,7 +325,8 @@ def main(config_path, mode):
             num_layers    = config["model"]["num_layers"],
             embedding_dim = config["model"]["embedding_dim"],
         ).to(device)
-        model.load_state_dict(torch.load("outputs/models/rnn_model.pt", map_location=device))
+        model_p = _resolve_path("outputs/models/rnn_model.pt", hf_repo, "rnn_model.pt")
+        model.load_state_dict(torch.load(model_p, map_location=device, weights_only=True))
 
         all_preds, all_targets = evaluate(
             model, dataloader, plain_idx, device,

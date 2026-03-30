@@ -1,0 +1,446 @@
+TEST PPL: 65.24
+============================================================
+CONTEXT : but with the growth of state and <MASK> fiscal aid <MASK> emphasis <MASK> <UNK> and the <UNK> <MASK> <MASK> responsibility for certain important functions this is no <MASK> true
+  POS   6: TARGET=and             PRED=and
+  POS   7: TARGET=federal         PRED=<UNK>
+  POS  10: TARGET=the             PRED=of
+  POS  12: TARGET=on              PRED=of
+  POS  17: TARGET=sharing         PRED=of
+  POS  18: TARGET=of              PRED=the
+  POS  27: TARGET=longer          PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : since strong <UNK> <UNK> was an experimental <UNK> during which the animals fail to eat in the experimental situation <MASK> thought that he could <UNK> the <UNK> <MASK> to <UNK> the <UNK> <MASK> through feeding
+  POS   4: TARGET=produce         PRED=was
+  POS  19: TARGET=<UNK>           PRED=he
+  POS  27: TARGET=<UNK>           PRED=<UNK>
+  POS  32: TARGET=<UNK>           PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : plato is at <MASK> just as <UNK> of the poets themselves <MASK> <MASK> is of their work
+  POS   3: TARGET=times           PRED=least
+  POS  11: TARGET=as              PRED=that
+  POS  12: TARGET=he              PRED=the
+  POS  15: TARGET=their           PRED=their
+------------------------------------------------------------
+CONTEXT : i considered <MASK> your <MASK> <MASK> be best carried out he explained by taking women whose <MASK> will of course be free more fully extend <MASK> <MASK> of <UNK>
+  POS   2: TARGET=that            PRED=that
+  POS   4: TARGET=views           PRED=<UNK>
+  POS   5: TARGET=would           PRED=to
+  POS  16: TARGET=<UNK>           PRED=<UNK>
+  POS  25: TARGET=the             PRED=the
+  POS  26: TARGET=<UNK>           PRED=<UNK>
+  POS  27: TARGET=of              PRED=of
+------------------------------------------------------------
+CONTEXT : the <UNK> in the <UNK> disk <MASK> in figure indicated an <UNK> <MASK> of the surface <MASK> af
+  POS   6: TARGET=shown           PRED=<UNK>
+  POS  12: TARGET=temperature     PRED=<UNK>
+  POS  16: TARGET=of              PRED=and
+------------------------------------------------------------
+CONTEXT : but that <UNK> like those of hundreds of other <UNK> was yet to <MASK> delivered
+  POS  13: TARGET=be              PRED=be
+------------------------------------------------------------
+CONTEXT : in the <UNK> <UNK> <UNK> <UNK> <MASK> whispered into <UNK> ear theres <UNK> be a fight
+  POS   6: TARGET=<UNK>           PRED=<UNK>
+  POS  12: TARGET=<UNK>           PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : <MASK> <MASK> up <MASK> <UNK> neck school worked out its <UNK> and taught <MASK>
+  POS   0: TARGET=we              PRED=he
+  POS   1: TARGET=set             PRED=<UNK>
+  POS   3: TARGET=the             PRED=the
+  POS  13: TARGET=there           PRED=him
+------------------------------------------------------------
+CONTEXT : the <MASK> guard however was still <UNK> on <UNK> bridge
+  POS   1: TARGET=special         PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : for <MASK> <UNK> the mother should <UNK> into half a cup <MASK> fresh <MASK> <UNK> enough white <UNK> <MASK> make a <UNK>
+  POS   1: TARGET=<UNK>           PRED=the
+  POS  11: TARGET=of              PRED=of
+  POS  13: TARGET=<UNK>           PRED=<UNK>
+  POS  18: TARGET=to              PRED=to
+------------------------------------------------------------
+CONTEXT : <MASK> dont care about anybody
+  POS   0: TARGET=he              PRED=i
+------------------------------------------------------------
+CONTEXT : what type of action can hope <MASK> win public support first in <MASK> country and then abroad
+  POS   6: TARGET=to              PRED=to
+  POS  12: TARGET=this            PRED=the
+------------------------------------------------------------
+CONTEXT : you stay out of <MASK> she <UNK> at me
+  POS   4: TARGET=this            PRED=me
+------------------------------------------------------------
+CONTEXT : it <MASK> open <MASK> inside
+  POS   1: TARGET=wont            PRED=was
+  POS   3: TARGET=from            PRED=her
+------------------------------------------------------------
+CONTEXT : with names and addresses listed <UNK> came <MASK>
+  POS   7: TARGET=next            PRED=up
+------------------------------------------------------------
+CONTEXT : in contrast the east <MASK> <UNK> led by such <UNK> <UNK> <MASK> khrushchev <UNK> and <UNK>
+  POS   4: TARGET=is              PRED=river
+  POS   8: TARGET=such            PRED=such
+  POS  11: TARGET=as              PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : <MASK> have you got <MASK> today
+  POS   0: TARGET=what            PRED=i
+  POS   4: TARGET=on              PRED=it
+------------------------------------------------------------
+CONTEXT : that is the goal of two new <MASK> being introduced <MASK> dallas <MASK> month
+  POS   2: TARGET=the             PRED=the
+  POS   7: TARGET=<UNK>           PRED=york
+  POS  10: TARGET=in              PRED=in
+  POS  12: TARGET=this            PRED=last
+------------------------------------------------------------
+CONTEXT : he was on the thin side with big hands and the kind of <UNK> that give at the power in <UNK> and <UNK>
+  POS   3: TARGET=the             PRED=the
+  POS  13: TARGET=<UNK>           PRED=<UNK>
+  POS  16: TARGET=away            PRED=up
+------------------------------------------------------------
+CONTEXT : many high school <MASK> go past my <MASK> <MASK> day and they look like perfect ladies to gentlemen
+  POS   3: TARGET=students        PRED=will
+  POS   7: TARGET=house           PRED=head
+  POS   8: TARGET=every           PRED=a
+  POS  16: TARGET=and             PRED=and
+------------------------------------------------------------
+CONTEXT : his <UNK> <UNK> <UNK> to the <UNK> position in an age when <UNK> <MASK> already been <UNK> to <UNK> and the <UNK> code of <UNK> had become a joke is <MASK> <UNK> <MASK> doubt intended a <UNK> but <UNK> symbol of good moving <UNK> and <UNK> <MASK> a world of <UNK> <MASK> and <UNK>
+  POS   7: TARGET=position        PRED=position
+  POS  13: TARGET=had             PRED=has
+  POS  21: TARGET=<UNK>           PRED=<UNK>
+  POS  30: TARGET=as              PRED=a
+  POS  32: TARGET=no              PRED=the
+  POS  46: TARGET=in              PRED=in
+  POS  51: TARGET=<UNK>           PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : <UNK> was out there <UNK> in the <UNK> cover was <UNK> the <UNK> house and having <UNK> <MASK> approach was determined to drive him <MASK> before he could get into the fight
+  POS   5: TARGET=in              PRED=in
+  POS  15: TARGET=having          PRED=having
+  POS  17: TARGET=his             PRED=the
+  POS  24: TARGET=off             PRED=and
+------------------------------------------------------------
+CONTEXT : <UNK> were mounted for military <MASK> <MASK> agencies and medical <MASK>
+  POS   4: TARGET=military        PRED=military
+  POS   5: TARGET=<UNK>           PRED=<UNK>
+  POS   6: TARGET=governmental    PRED=of
+  POS  10: TARGET=schools         PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : he served as president of the <MASK> congress
+  POS   1: TARGET=served          PRED=served
+  POS   6: TARGET=continental     PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : the moment the sea <MASK> <MASK> <MASK> some <UNK> sense warned him <MASK> he would survive <MASK> this <UNK> element <MASK> <MASK> he did not panic
+  POS   4: TARGET=closed          PRED=was
+  POS   5: TARGET=over            PRED=<UNK>
+  POS   6: TARGET=nick            PRED=in
+  POS  12: TARGET=that            PRED=that
+  POS  16: TARGET=in              PRED=in
+  POS  20: TARGET=only            PRED=and
+  POS  21: TARGET=if              PRED=which
+------------------------------------------------------------
+CONTEXT : when the family <MASK> failed mercer left school and on <MASK> mothers <MASK> for she <MASK> that he to become an actor he joined a <MASK> little theater group
+  POS   3: TARGET=business        PRED=had
+  POS  10: TARGET=his             PRED=the
+  POS  12: TARGET=<UNK>           PRED=<UNK>
+  POS  15: TARGET=hoped           PRED=was
+  POS  18: TARGET=would           PRED=would
+  POS  25: TARGET=local           PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : here you can pick up a <UNK> or public <UNK> to <MASK> to the center of the city
+  POS  11: TARGET=return          PRED=<UNK>
+  POS  14: TARGET=center          PRED=center
+  POS  15: TARGET=of              PRED=of
+------------------------------------------------------------
+CONTEXT : other witnesses after <UNK> before the jury which <MASK> is of into possible income tax <UNK> <UNK> that <MASK> <UNK> were attempting to <UNK> <UNK> and his company with a number of <UNK> <MASK> <UNK> and alex
+  POS   8: TARGET=<UNK>           PRED=<UNK>
+  POS  10: TARGET=<UNK>           PRED=<UNK>
+  POS  18: TARGET=government      PRED=the
+  POS  33: TARGET=including       PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : <MASK> a boat <UNK> through a local bank is done much the same <MASK> <MASK> an automobile loan is extended
+  POS   0: TARGET=having          PRED=as
+  POS  13: TARGET=way             PRED=<UNK>
+  POS  14: TARGET=as              PRED=that
+------------------------------------------------------------
+CONTEXT : some members of the organization called attention also to the article on <UNK> of <MASK> the daily <MASK> and three minutes a day as being very helpful
+  POS  14: TARGET=<UNK>           PRED=<UNK>
+  POS  17: TARGET=prayer          PRED=<UNK>
+  POS  24: TARGET=being           PRED=being
+------------------------------------------------------------
+CONTEXT : during his <UNK> visit <MASK> <UNK> recently conducted the <UNK> <MASK> de <UNK> in france and the santa the orchestra in rome
+  POS   3: TARGET=visit           PRED=visit
+  POS   4: TARGET=abroad          PRED=the
+  POS  10: TARGET=<UNK>           PRED=<UNK>
+  POS  18: TARGET=<UNK>           PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : <MASK> snake worked away very slowly and <MASK> and <MASK> a but kind of dignity and beauty <MASK> he carried <MASK> head a little <MASK> the rolled <UNK>
+  POS   0: TARGET=the             PRED=the
+  POS   7: TARGET=<UNK>           PRED=<UNK>
+  POS   9: TARGET=with            PRED=<UNK>
+  POS  11: TARGET=<UNK>           PRED=<UNK>
+  POS  17: TARGET=and             PRED=when
+  POS  20: TARGET=his             PRED=his
+  POS  24: TARGET=above           PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : today africa is <UNK> <UNK> away from <MASK> west and <UNK> it would seem into the soviet <UNK>
+  POS   7: TARGET=the             PRED=the
+------------------------------------------------------------
+CONTEXT : <UNK> the <MASK> of economic integration in <UNK> <UNK> the nature of the protestant <MASK>
+  POS   2: TARGET=<UNK>           PRED=<UNK>
+  POS  14: TARGET=development     PRED=world
+------------------------------------------------------------
+CONTEXT : <MASK> <UNK> and his <UNK> had fought a but they <MASK> no targets
+  POS   0: TARGET=<UNK>           PRED=the
+  POS   7: TARGET=<UNK>           PRED=him
+  POS  10: TARGET=had             PRED=had
+------------------------------------------------------------
+CONTEXT : he was just short <MASK> arms reach when he stopped
+  POS   4: TARGET=of              PRED=of
+------------------------------------------------------------
+CONTEXT : i wish to <UNK> two <UNK> changes <MASK> washington square
+  POS   7: TARGET=in              PRED=in
+------------------------------------------------------------
+CONTEXT : the trees <UNK> more closely together their <UNK> <MASK> leaves <UNK> in a <UNK> <UNK> against the sun
+  POS   8: TARGET=and             PRED=and
+  POS  13: TARGET=<UNK>           PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : hell understand you might give him <MASK> of <MASK> <UNK> <UNK>
+  POS   6: TARGET=sort            PRED=out
+  POS   8: TARGET=a               PRED=the
+------------------------------------------------------------
+CONTEXT : west germany <MASK> face the crucial <MASK> that lie <MASK> on <MASK> and <UNK> <MASK> a <UNK> government
+  POS   0: TARGET=west            PRED=west
+  POS   2: TARGET=will            PRED=to
+  POS   6: TARGET=tests           PRED=<UNK>
+  POS   9: TARGET=ahead           PRED=<UNK>
+  POS  11: TARGET=berlin          PRED=<UNK>
+  POS  14: TARGET=with            PRED=of
+------------------------------------------------------------
+CONTEXT : <MASK> ordinary hot bath or <UNK> will do the same
+  POS   0: TARGET=an              PRED=the
+------------------------------------------------------------
+CONTEXT : our <MASK> is also threatening to <UNK> us
+  POS   1: TARGET=enemy           PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : they felt that they were <UNK> as much as they could and that any control <MASK> <MASK> might be present <MASK> prevent response must be on an unconscious level
+  POS  15: TARGET=factors         PRED=that
+  POS  16: TARGET=which           PRED=it
+  POS  20: TARGET=to              PRED=to
+  POS  27: TARGET=unconscious     PRED=adequate
+------------------------------------------------------------
+CONTEXT : not only as we know did <UNK> <UNK> his <MASK> <UNK> <MASK> on <UNK> <MASK> something that we <MASK> consider as a serious <UNK> <MASK> to the problem ie as something thoroughly <UNK> and <UNK> but the <UNK> leaders went out of their way to be openly <UNK> to khrushchev calling him a <MASK> a <UNK> <MASK> so on
+  POS   8: TARGET=publicly        PRED=the
+  POS   9: TARGET=treat           PRED=<UNK>
+  POS  11: TARGET=attack          PRED=<UNK>
+  POS  14: TARGET=as              PRED=and
+  POS  18: TARGET=cannot          PRED=might
+  POS  24: TARGET=approach        PRED=<UNK>
+  POS  38: TARGET=leaders         PRED=leaders
+  POS  41: TARGET=of              PRED=of
+  POS  53: TARGET=<UNK>           PRED=<UNK>
+  POS  56: TARGET=and             PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : to <UNK> the first <UNK> in the king james bible <UNK> <UNK> are the poor in spirit
+  POS   4: TARGET=<UNK>           PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : thats not getting <MASK> the <UNK> out of the orange now is it
+  POS   3: TARGET=all             PRED=about
+  POS   6: TARGET=out             PRED=out
+------------------------------------------------------------
+CONTEXT : the city <MASK> the higher <UNK> house hotel and apartment house fees to bring in <MASK> additional a year
+  POS   1: TARGET=city            PRED=city
+  POS   2: TARGET=expects         PRED=of
+  POS  15: TARGET=an              PRED=the
+------------------------------------------------------------
+CONTEXT : he has served as a border <UNK> and <MASK> in the signal corps of <MASK> <MASK> <MASK>
+  POS   8: TARGET=was             PRED=<UNK>
+  POS  14: TARGET=the             PRED=the
+  POS  15: TARGET=us              PRED=<UNK>
+  POS  16: TARGET=army            PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : the states <MASK> system <UNK> miles of broken bridges and missing <UNK> it would obviously remain out of commission for weeks
+  POS   1: TARGET=states          PRED=states
+  POS   2: TARGET=railroad        PRED=of
+  POS   3: TARGET=system          PRED=system
+------------------------------------------------------------
+CONTEXT : it is the <UNK> <UNK> and <UNK> of this <UNK> which <MASK> the inner <UNK> of the <UNK> of the mystery story
+  POS  11: TARGET=<UNK>           PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : <UNK> we shall not <MASK> the experiment of three <UNK> tossed once from that of <MASK> die tossed three times
+  POS   4: TARGET=<UNK>           PRED=<UNK>
+  POS  15: TARGET=one             PRED=the
+------------------------------------------------------------
+CONTEXT : at the end of work one day the personnel man took the <UNK> one at a time asked them <MASK> sit behind the <UNK> desk and he then <MASK> <MASK> role of a number of people who might come to one <UNK> with a number him <UNK> and for a <MASK> <MASK> <MASK>
+  POS   3: TARGET=of              PRED=of
+  POS   5: TARGET=one             PRED=one
+  POS  13: TARGET=one             PRED=one
+  POS  19: TARGET=to              PRED=to
+  POS  28: TARGET=played          PRED=<UNK>
+  POS  29: TARGET=the             PRED=the
+  POS  40: TARGET=the             PRED=one
+  POS  45: TARGET=of              PRED=of
+  POS  50: TARGET=number          PRED=<UNK>
+  POS  51: TARGET=of              PRED=of
+  POS  52: TARGET=purposes        PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : certain <UNK> statements <MASK> <MASK> for more <UNK> <MASK> may be contained <MASK> the <UNK> columns <MASK> a <MASK> line on the <UNK> <UNK> sheet
+  POS   3: TARGET=make            PRED=are
+  POS   4: TARGET=provision       PRED=<UNK>
+  POS   8: TARGET=than            PRED=<UNK>
+  POS   9: TARGET=may             PRED=may
+  POS  12: TARGET=in              PRED=by
+  POS  16: TARGET=of              PRED=of
+  POS  18: TARGET=single          PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : i put <UNK> <MASK> the <UNK> because he promised to get my firm <MASK> <UNK> account at navy <UNK> <UNK> said
+  POS   3: TARGET=on              PRED=from
+  POS  13: TARGET=the             PRED=and
+------------------------------------------------------------
+CONTEXT : <UNK> <UNK> was <MASK> exception to these <UNK> <UNK> concepts
+  POS   3: TARGET=no              PRED=not
+------------------------------------------------------------
+CONTEXT : the <UNK> of protestant <UNK> to social differences has often been <UNK> to the <MASK> spirit of protestant religious life
+  POS  14: TARGET=<UNK>           PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : he was interested in robert <UNK> the man without <MASK>
+  POS   4: TARGET=robert          PRED=robert
+  POS   9: TARGET=qualities       PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : there were <UNK> square miles of <UNK> space around them but he <UNK> the <UNK> the her gesture none <MASK> <MASK>
+  POS  15: TARGET=of              PRED=of
+  POS  19: TARGET=the             PRED=of
+  POS  20: TARGET=less            PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : where were the <MASK> she had expected
+  POS   3: TARGET=<UNK>           PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : they stand <MASK> inches <MASK> <UNK> <UNK> <UNK> in the ceiling inches in the side walls inches in the <MASK>
+  POS   2: TARGET=for             PRED=the
+  POS   4: TARGET=of              PRED=and
+  POS  19: TARGET=<UNK>           PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : meanwhile the private colleges have increased on <UNK> rates so much that they have raised an economic <UNK> which <UNK> their scholarship funds
+  POS   4: TARGET=have            PRED=have
+  POS   6: TARGET=their           PRED=on
+------------------------------------------------------------
+CONTEXT : this is true <MASK> two reasons because communism is <MASK> <UNK> and in practice <UNK> to these conditions
+  POS   3: TARGET=for             PRED=the
+  POS   9: TARGET=both            PRED=not
+  POS  12: TARGET=in              PRED=the
+  POS  13: TARGET=practice        PRED=practice
+------------------------------------------------------------
+CONTEXT : much <MASK> the <MASK> <MASK> <UNK> <UNK> is easily removed when <MASK> but requires <MASK> if allowed <MASK> dry
+  POS   1: TARGET=of              PRED=of
+  POS   3: TARGET=dirt            PRED=<UNK>
+  POS   4: TARGET=and             PRED=of
+  POS  11: TARGET=<UNK>           PRED=it
+  POS  14: TARGET=<UNK>           PRED=it
+  POS  17: TARGET=to              PRED=to
+------------------------------------------------------------
+CONTEXT : in the next moment it seemed the <UNK> was crowded as <UNK> <UNK> <UNK> kids and a dog
+  POS  10: TARGET=with            PRED=to
+------------------------------------------------------------
+CONTEXT : we do however recommend those <UNK> covers to prevent <MASK> people and <MASK> <UNK> <MASK> <UNK> generally from <UNK> <MASK> <MASK> <MASK> pool
+  POS   9: TARGET=both            PRED=the
+  POS  12: TARGET=<UNK>           PRED=the
+  POS  14: TARGET=and             PRED=and
+  POS  19: TARGET=<UNK>           PRED=<UNK>
+  POS  20: TARGET=in              PRED=the
+  POS  21: TARGET=the             PRED=the
+------------------------------------------------------------
+CONTEXT : i have be time and again that some bit <MASK> particularly <UNK> at <UNK> behavior on the <MASK> of a patient <UNK> in the final analysis <MASK> <MASK> basis
+  POS   2: TARGET=found           PRED=a
+  POS   9: TARGET=of              PRED=is
+  POS  12: TARGET=and             PRED=the
+  POS  17: TARGET=part            PRED=<UNK>
+  POS  26: TARGET=on              PRED=of
+  POS  27: TARGET=this            PRED=the
+------------------------------------------------------------
+CONTEXT : <MASK> effect of the <UNK> there of these discussions was to focus attention on practical applications and the necessity of being <MASK> with the facts knowledge of <MASK> are force of even the <UNK> <UNK> atomic weapon this have a bearing <MASK> judgments as to the <UNK> of its use to defend berlin for example
+  POS   0: TARGET=one             PRED=the
+  POS   5: TARGET=<UNK>           PRED=<UNK>
+  POS  18: TARGET=necessity       PRED=types
+  POS  21: TARGET=armed           PRED=<UNK>
+  POS  27: TARGET=the             PRED=<UNK>
+  POS  28: TARGET=destructive     PRED=and
+  POS  37: TARGET=would           PRED=to
+  POS  41: TARGET=on              PRED=of
+------------------------------------------------------------
+CONTEXT : many of us in public relations were <UNK> that richard l <UNK> chose to <MASK> his editorial in the march communications supplement to the merger of the public relations society of america <MASK> the american <MASK> relations association
+  POS  14: TARGET=<UNK>           PRED=<UNK>
+  POS  32: TARGET=and             PRED=and
+  POS  35: TARGET=public          PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : a wet herd was a herd of <MASK> made up <MASK> <MASK> <UNK> while wet stuff referred to <MASK> <UNK> milk
+  POS   7: TARGET=cattle          PRED=<UNK>
+  POS  10: TARGET=entirely        PRED=to
+  POS  11: TARGET=of              PRED=<UNK>
+  POS  18: TARGET=<UNK>           PRED=the
+------------------------------------------------------------
+CONTEXT : <UNK> <UNK> in a a <MASK> vigorous stood up well under the two artists <MASK> <UNK> <MASK>
+  POS   3: TARGET=a               PRED=a
+  POS   4: TARGET=although        PRED=<UNK>
+  POS   5: TARGET=also            PRED=<UNK>
+  POS  14: TARGET=strong          PRED=of
+  POS  16: TARGET=treatment       PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : planes made her feel faint and in <UNK> <MASK> she had gone that <MASK> she had been given raw fish for breakfast and so she had come straight home
+  POS   8: TARGET=where           PRED=that
+  POS  13: TARGET=summer          PRED=if
+------------------------------------------------------------
+CONTEXT : we assume are that <MASK> union <UNK> <MASK> possibility that <MASK> increases may <UNK> <UNK> increases and it does not entirely <UNK> the effect of price <MASK> <UNK> from its own <MASK> increases upon the from wage rate
+  POS   2: TARGET=further         PRED=<UNK>
+  POS   4: TARGET=the             PRED=the
+  POS   7: TARGET=the             PRED=the
+  POS  10: TARGET=<UNK>           PRED=the
+  POS  26: TARGET=increases       PRED=and
+  POS  31: TARGET=wage            PRED=<UNK>
+  POS  35: TARGET=real            PRED=basic
+------------------------------------------------------------
+CONTEXT : the first dilemma was the morality of nuclear <MASK> itself
+  POS   8: TARGET=warfare         PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : <MASK> in rhode island
+  POS   0: TARGET=practices       PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : this <MASK> film set in italy is a <UNK> <UNK> <MASK> shock and terror all shot in lovely <UNK> <UNK> <MASK> <UNK> that at times you almost forget the of the movie is dealing with
+  POS   1: TARGET=french          PRED=<UNK>
+  POS   4: TARGET=in              PRED=in
+  POS  10: TARGET=in              PRED=of
+  POS  20: TARGET=so              PRED=and
+  POS  29: TARGET=<UNK>           PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : if you go broke she said smiling up at him ill <MASK> you
+  POS  11: TARGET=leave           PRED=tell
+------------------------------------------------------------
+CONTEXT : he found an empty bench opened a <MASK> and stretched his legs before <MASK>
+  POS   7: TARGET=newspaper       PRED=<UNK>
+  POS  13: TARGET=him             PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : i <MASK> want to touch him and i hoped ma would do it but she kept looking at the kids clothes <UNK> on the floor and the pool of <MASK> by them and didnt make any move to
+  POS   1: TARGET=didnt           PRED=dont
+  POS  29: TARGET=water           PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : another <MASK> it should be <UNK> with a cut <UNK> <MASK> times <MASK>
+  POS   1: TARGET=said            PRED=<UNK>
+  POS  10: TARGET=three           PRED=of
+  POS  12: TARGET=daily           PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : desegregation has been opposed <MASK> massive resistance <UNK> pupil assignment with no <UNK> of negro children and <MASK> <UNK>
+  POS   4: TARGET=by              PRED=the
+  POS  17: TARGET=hate            PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : sure theyre giving <MASK> hope
+  POS   3: TARGET=up              PRED=the
+------------------------------------------------------------
+CONTEXT : <MASK> a brief note <MASK> appreciation <MASK> <MASK> president johnson and <UNK> <UNK> driver <UNK> <UNK> for <MASK> a <UNK> by of people to people good will
+  POS   0: TARGET=just            PRED=for
+  POS   4: TARGET=of              PRED=of
+  POS   6: TARGET=to              PRED=is
+  POS   7: TARGET=vice            PRED=the
+  POS  17: TARGET=providing       PRED=<UNK>
+  POS  20: TARGET=example         PRED=<UNK>
+------------------------------------------------------------
+CONTEXT : what did she think he of do
+  POS   5: TARGET=could           PRED=could
+------------------------------------------------------------
+CONTEXT : this phase consists of four items urban land use <MASK> land use physical <MASK> and public utility service areas
+  POS   9: TARGET=rural           PRED=of
+  POS  13: TARGET=features        PRED=tax
+------------------------------------------------------------

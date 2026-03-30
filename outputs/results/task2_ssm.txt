@@ -1,0 +1,402 @@
+TEST PPL: 251.26
+============================================================
+CONTEXT : it should be kept in mind that the ease or difficulty with which a town or city can convert to the proposed plan is directly dependent upon the financial condition of that town or
+TARGET  : should be kept in mind that the ease or difficulty with which a town or city can convert to the proposed plan is directly dependent upon the financial condition of that town or city
+PRED    : is be <UNK> on the that the <UNK> of <UNK> in the the <UNK> is <UNK> or be the the <UNK> loan to not to on the <UNK> problem of the the is <UNK>
+------------------------------------------------------------
+CONTEXT : this is really a deficiency in the <UNK> field namely that it is not <UNK>
+TARGET  : is really a deficiency in the <UNK> field namely that it is not <UNK> closed
+PRED    : is a a <UNK> in the <UNK> of of that the is not a and
+------------------------------------------------------------
+CONTEXT : warm enough to swim real indian
+TARGET  : enough to swim real indian summer
+PRED    : <UNK> to be in and trade
+------------------------------------------------------------
+CONTEXT : the same sort of thinking plays so large a part in both <UNK> and more that we must examine it in some
+TARGET  : same sort of thinking plays so large a part in both <UNK> and more that we must examine it in some detail
+PRED    : <UNK> thing of <UNK> of a that that <UNK> of the the and <UNK> than the are be the in the <UNK>
+------------------------------------------------------------
+CONTEXT : each human being known only by a given name had a cash
+TARGET  : human being known only by a given name had a cash value
+PRED    : of beings <UNK> as the the <UNK> <UNK> of been <UNK> <UNK>
+------------------------------------------------------------
+CONTEXT : this however can only be considered approximate as the diameter of the pulley was increased by the <UNK> of tape and the tape was occasionally removed from the pulley during the
+TARGET  : however can only be considered approximate as the diameter of the pulley was increased by the <UNK> of tape and the tape was occasionally removed from the pulley during the runs
+PRED    : is the be be <UNK> as with a <UNK> of the <UNK> <UNK> <UNK> by the <UNK> of the and <UNK> <UNK> board <UNK> <UNK> the the <UNK> <UNK> the <UNK>
+------------------------------------------------------------
+CONTEXT : lewis himself <UNK> these
+TARGET  : himself <UNK> these tales
+PRED    : was was the <UNK>
+------------------------------------------------------------
+CONTEXT : look at those
+TARGET  : at those bastards
+PRED    : at the <UNK>
+------------------------------------------------------------
+CONTEXT : we set up the <UNK> neck school worked out its curriculum and taught
+TARGET  : set up the <UNK> neck school worked out its curriculum and taught there
+PRED    : are up the <UNK> of of for out of <UNK> and <UNK> him
+------------------------------------------------------------
+CONTEXT : <UNK>
+TARGET  : guns
+PRED    : <UNK>
+------------------------------------------------------------
+CONTEXT : every morning <UNK> of prisoners would be sent out to labor in nearby
+TARGET  : morning <UNK> of prisoners would be sent out to labor in nearby factories
+PRED    : man i <UNK> the <UNK> be <UNK> to of the the the <UNK>
+------------------------------------------------------------
+CONTEXT : im
+TARGET  : sorry
+PRED    : not
+------------------------------------------------------------
+CONTEXT : there is a way out of
+TARGET  : is a way out of this
+PRED    : is no <UNK> to of the
+------------------------------------------------------------
+CONTEXT : does this make it any easier
+TARGET  : this make it any easier coward
+PRED    : the is a possible <UNK> to
+------------------------------------------------------------
+CONTEXT : the <UNK> drinks <UNK>
+TARGET  : <UNK> drinks <UNK> tea
+PRED    : <UNK> <UNK> of <UNK>
+------------------------------------------------------------
+CONTEXT : i thought shed gone upstairs and expected to hear she
+TARGET  : thought shed gone upstairs and expected to hear she had
+PRED    : dont i have out to i to do the said
+------------------------------------------------------------
+CONTEXT : in most cases service in the corps will probably be considered a ground for temporary
+TARGET  : most cases service in the corps will probably be considered a ground for temporary <UNK>
+PRED    : the cases the is the <UNK> should be be <UNK> as <UNK> for the <UNK>
+------------------------------------------------------------
+CONTEXT : ann was plainly disappointed in his
+TARGET  : was plainly disappointed in his appearance
+PRED    : <UNK> <UNK> <UNK> and the <UNK>
+------------------------------------------------------------
+CONTEXT : in a bold sometimes careless form there is nothing
+TARGET  : a bold sometimes careless form there is nothing academic
+PRED    : the <UNK> <UNK> <UNK> a a is a to
+------------------------------------------------------------
+CONTEXT : hes ruined us do you hear me hes ruined
+TARGET  : ruined us do you hear me hes ruined us
+PRED    : a me to not think the to going me
+------------------------------------------------------------
+CONTEXT : since mrs calhoun remembered only that the marriage had been in the spring he started to <UNK> through several
+TARGET  : mrs calhoun remembered only that the marriage had been in the spring he started to <UNK> through several months
+PRED    : the <UNK> was the a the <UNK> <UNK> been <UNK> the <UNK> of was to the the the <UNK>
+------------------------------------------------------------
+CONTEXT : long thin
+TARGET  : thin suitcase
+PRED    : ago legs
+------------------------------------------------------------
+CONTEXT : about per cent call themselves christians in order to keep up appearances and be considered respectable and only the last per cent are genuine christians and <UNK> in
+TARGET  : per cent call themselves christians in order to keep up appearances and be considered respectable and only the last per cent are genuine christians and <UNK> in democracy
+PRED    : the cent of for in in the to <UNK> the the to <UNK> <UNK> as <UNK> <UNK> <UNK> <UNK> few cent of <UNK> <UNK> to <UNK> of the
+------------------------------------------------------------
+CONTEXT : what have you got on
+TARGET  : have you got on today
+PRED    : is you been to the
+------------------------------------------------------------
+CONTEXT : that is the goal of two new collections being introduced in dallas this
+TARGET  : is the goal of two new collections being introduced in dallas this month
+PRED    : is the <UNK> of the <UNK> <UNK> and <UNK> by the county year
+------------------------------------------------------------
+CONTEXT : keith told penny about his dream to return to india and
+TARGET  : told penny about his dream to return to india and burma
+PRED    : was him to the <UNK> of be to the and <UNK>
+------------------------------------------------------------
+CONTEXT : many high school students go past my house every day and they look like perfect ladies and
+TARGET  : high school students go past my house every day and they look like perfect ladies and gentlemen
+PRED    : of school districts have to the <UNK> and day and <UNK> are at a <UNK> and <UNK>
+------------------------------------------------------------
+CONTEXT : his <UNK> <UNK> <UNK> to the ridiculous position in an age when <UNK> had already been <UNK> to museums and the <UNK> code of <UNK> had become a joke is as <UNK> no doubt intended a <UNK> but gracious symbol of good moving <UNK> and <UNK> in a world of <UNK> <UNK> and
+TARGET  : <UNK> <UNK> <UNK> to the ridiculous position in an age when <UNK> had already been <UNK> to museums and the <UNK> code of <UNK> had become a joke is as <UNK> no doubt intended a <UNK> but gracious symbol of good moving <UNK> and <UNK> in a world of <UNK> <UNK> and <UNK>
+PRED    : <UNK> <UNK> <UNK> <UNK> the <UNK> <UNK> of the <UNK> of the <UNK> been been <UNK> by the and <UNK> <UNK> <UNK> of the <UNK> been <UNK> <UNK> of <UNK> <UNK> as more that to <UNK> <UNK> also for for the <UNK> and and <UNK> <UNK> the <UNK> war <UNK> <UNK> <UNK> <UNK>
+------------------------------------------------------------
+CONTEXT : gradually the wash climbed upward forcing him toward open
+TARGET  : the wash climbed upward forcing him toward open range
+PRED    : he <UNK> wheel up and him to the the
+------------------------------------------------------------
+CONTEXT : the council on national defense of the american medical association contributed a brief article to each issue entitled this is your
+TARGET  : council on national defense of the american medical association contributed a brief article to each issue entitled this is your <UNK>
+PRED    : <UNK> of the <UNK> is the <UNK> people illustration of to <UNK> <UNK> in the other of to year a <UNK>
+------------------------------------------------------------
+CONTEXT : in others by business and professional <UNK> as with franklin and adams or in <UNK> case by an influential
+TARGET  : others by business and professional <UNK> as with franklin and adams or in <UNK> case by an influential marriage
+PRED    : the the the activity <UNK> <UNK> of well the <UNK> <UNK> <UNK> <UNK> the <UNK> the the <UNK> <UNK>
+------------------------------------------------------------
+CONTEXT : a man mountain running to <UNK> in his
+TARGET  : man mountain running to <UNK> in his <UNK>
+PRED    : <UNK> who had down the the the <UNK>
+------------------------------------------------------------
+CONTEXT : though merely clear glass it was a distinctive trade mark for an <UNK> actor who hoped to <UNK> himself upon the memories of
+TARGET  : merely clear glass it was a distinctive trade mark for an <UNK> actor who hoped to <UNK> himself upon the memories of producers
+PRED    : the a that of is a <UNK> <UNK> in of the <UNK> <UNK> or had that be the in the <UNK> of the
+------------------------------------------------------------
+CONTEXT : you will visit a few churches that are exceptional yet often <UNK> a magnificent square the main shopping district the spanish steps and the lovely <UNK>
+TARGET  : will visit a few churches that are exceptional yet often <UNK> a magnificent square the main shopping district the spanish steps and the lovely <UNK> gardens
+PRED    : can be the <UNK> years in the <UNK> to to <UNK> the <UNK> <UNK> of <UNK> <UNK> center court <UNK> <UNK> to <UNK> <UNK> <UNK> of
+------------------------------------------------------------
+CONTEXT : other witnesses after appearances before the jury which reportedly is <UNK> into possible income tax <UNK> disclosed that government <UNK> were attempting to <UNK> stein and his company with a number of <UNK> including <UNK> and
+TARGET  : witnesses after appearances before the jury which reportedly is <UNK> into possible income tax <UNK> disclosed that government <UNK> were attempting to <UNK> stein and his company with a number of <UNK> including <UNK> and alex
+PRED    : <UNK> are the for the <UNK> said was had <UNK> the the <UNK> tax collection <UNK> that the <UNK> the <UNK> to be the in <UNK> <UNK> and the <UNK> of <UNK> <UNK> the <UNK> <UNK>
+------------------------------------------------------------
+CONTEXT : of course individual financing arrangements depend a good deal on the <UNK> earning power credit rating and local bank
+TARGET  : course individual financing arrangements depend a good deal on the <UNK> earning power credit rating and local bank policy
+PRED    : course the <UNK> are for on <UNK> deal of the <UNK> of and and in for <UNK> government of
+------------------------------------------------------------
+CONTEXT : some members of the organization called attention also to the article on <UNK> of inspiration the daily prayer and three minutes a day as being very
+TARGET  : members of the organization called attention also to the article on <UNK> of inspiration the daily prayer and three minutes a day as being very helpful
+PRED    : of of the <UNK> of the to to the <UNK> of the and the from <UNK> post and the <UNK> later <UNK> for well <UNK> <UNK>
+------------------------------------------------------------
+CONTEXT : during his <UNK> visit abroad <UNK> recently conducted the <UNK> <UNK> de <UNK> in france and the santa <UNK> orchestra in
+TARGET  : his <UNK> visit abroad <UNK> recently conducted the <UNK> <UNK> de <UNK> in france and the santa <UNK> orchestra in rome
+PRED    : the <UNK> <UNK> to and <UNK> <UNK> the <UNK> <UNK> <UNK> <UNK> <UNK> the and <UNK> <UNK> <UNK> <UNK> <UNK> the
+------------------------------------------------------------
+CONTEXT : the snake worked away very slowly and <UNK> and with a <UNK> kind of dignity and beauty and he carried his head a little above the rolled
+TARGET  : snake worked away very slowly and <UNK> and with a <UNK> kind of dignity and beauty and he carried his head a little above the rolled <UNK>
+PRED    : <UNK> was out from well and <UNK> the <UNK> the <UNK> <UNK> of <UNK> and <UNK> of <UNK> had out <UNK> up <UNK> <UNK> the <UNK> in
+------------------------------------------------------------
+CONTEXT : only in europe have our lines remained firm and there only on the
+TARGET  : in europe have our lines remained firm and there only on the surface
+PRED    : the the was been <UNK> of in in <UNK> is a the <UNK>
+------------------------------------------------------------
+CONTEXT : the <UNK> between central city and suburb negro and white blue collar and white collar can be viewed as <UNK> of this deeper <UNK> of trends in the
+TARGET  : <UNK> between central city and suburb negro and white blue collar and white collar can be viewed as <UNK> of this deeper <UNK> of trends in the metropolis
+PRED    : <UNK> <UNK> the and and <UNK> of <UNK> <UNK> <UNK> and <UNK> <UNK> <UNK> against be <UNK> as a as the <UNK> <UNK> <UNK> the in the <UNK>
+------------------------------------------------------------
+CONTEXT : alexander
+TARGET  : said
+PRED    : <UNK>
+------------------------------------------------------------
+CONTEXT : bishop rushed on deck to grab a mm gun pumping out rounds before sticks of three bombs each crashed into holds one three and
+TARGET  : rushed on deck to grab a mm gun pumping out rounds before sticks of three bombs each crashed into holds one three and five
+PRED    : <UNK> out the and the the <UNK> <UNK> and the of of the the the feet and of in the the of years <UNK>
+------------------------------------------------------------
+CONTEXT : the sound of his head striking the solid wood was an ultimate <UNK>
+TARGET  : sound of his head striking the solid wood was an ultimate <UNK> sound
+PRED    : <UNK> of the <UNK> <UNK> <UNK> <UNK> <UNK> and <UNK> <UNK> <UNK> of
+------------------------------------------------------------
+CONTEXT : another <UNK> writing under similar circumstances before atlanta reported the yankees keep shooting so i am afraid they will knock over my <UNK> so i will
+TARGET  : <UNK> writing under similar circumstances before atlanta reported the yankees keep shooting so i am afraid they will knock over my <UNK> so i will close
+PRED    : <UNK> <UNK> was the <UNK> in the was the <UNK> were the in that have not to can be a the <UNK> <UNK> that have not
+------------------------------------------------------------
+CONTEXT : i wish to advocate two drastic changes in washington
+TARGET  : wish to advocate two drastic changes in washington square
+PRED    : dont i do the <UNK> house in the dc
+------------------------------------------------------------
+CONTEXT : there was a peculiar density about it a thick substance that could be sensed but never identified never actually
+TARGET  : was a peculiar density about it a thick substance that could be sensed but never identified never actually perceived
+PRED    : is no <UNK> <UNK> of the that <UNK> <UNK> of the be <UNK> in it could the could never
+------------------------------------------------------------
+CONTEXT : i wouldnt want to ask for a <UNK> its really just a routine
+TARGET  : wouldnt want to ask for a <UNK> its really just a routine thing
+PRED    : dont have to be for the moment <UNK> <UNK> <UNK> a <UNK> <UNK>
+------------------------------------------------------------
+CONTEXT : west germany will face the crucial tests that lie ahead on berlin and unification with a coalition
+TARGET  : germany will face the crucial tests that lie ahead on berlin and unification with a coalition government
+PRED    : berlin will be the <UNK> point of the in of the and the of the <UNK> government
+------------------------------------------------------------
+CONTEXT : more emphasis was put upon the fact that international law was the law of civilized
+TARGET  : emphasis was put upon the fact that international law was the law of civilized nations
+PRED    : than on <UNK> on the <UNK> that the <UNK> is <UNK> <UNK> of the <UNK>
+------------------------------------------------------------
+CONTEXT : an ordinary hot bath or shower will do the
+TARGET  : ordinary hot bath or shower will do the same
+PRED    : <UNK> <UNK> <UNK> in <UNK> in be it <UNK>
+------------------------------------------------------------
+CONTEXT : what a terrible thing that <UNK> wall in
+TARGET  : a terrible thing that <UNK> wall in berlin
+PRED    : is man thing about the is is the
+------------------------------------------------------------
+CONTEXT : while the interpretations that have been given are <UNK> only they gain support from such comments as the following which was made by one of the kohnstammnegative subjects who did not on the first trial perceive the <UNK>
+TARGET  : the interpretations that have been given are <UNK> only they gain support from such comments as the following which was made by one of the kohnstammnegative subjects who did not on the first trial perceive the <UNK> illusion
+PRED    : the <UNK> of the been <UNK> in <UNK> and by are and for the as and <UNK> <UNK> <UNK> are <UNK> in the of the <UNK> subjects who are not <UNK> the <UNK> time of or <UNK> of
+------------------------------------------------------------
+CONTEXT : i want captain
+TARGET  : want captain docherty
+PRED    : dont to i
+------------------------------------------------------------
+CONTEXT : he looked very carefully at every piece of <UNK> as though hoping to store this information carefully in his
+TARGET  : looked very carefully at every piece of <UNK> as though hoping to store this information carefully in his mind
+PRED    : was at <UNK> <UNK> the time of the and he it that <UNK> for <UNK> is <UNK> the <UNK>
+------------------------------------------------------------
+CONTEXT : not only as we know did <UNK> <UNK> publicly treat khrushchevs attack on <UNK> as something that we cannot consider as a serious <UNK> approach to the problem ie as something thoroughly <UNK> and <UNK> but the <UNK> leaders went out of their way to be openly <UNK> to khrushchev calling him a <UNK> a <UNK> and so
+TARGET  : only as we know did <UNK> <UNK> publicly treat khrushchevs attack on <UNK> as something that we cannot consider as a serious <UNK> approach to the problem ie as something thoroughly <UNK> and <UNK> but the <UNK> leaders went out of their way to be openly <UNK> to khrushchev calling him a <UNK> a <UNK> and so on
+PRED    : a the a can that not the and <UNK> the <UNK> on the <UNK> well of <UNK> are be the a <UNK> <UNK> of to the <UNK> of that the of <UNK> <UNK> <UNK> <UNK> not <UNK> of in to of the <UNK> into the <UNK> and and the the him to <UNK> <UNK> <UNK> <UNK> <UNK> that
+------------------------------------------------------------
+CONTEXT : to illustrate the first blessing in the king james bible reads blessed are the poor in
+TARGET  : illustrate the first blessing in the king james bible reads blessed are the poor in spirit
+PRED    : the the <UNK> time of the <UNK> james s and to by <UNK> <UNK> <UNK> the
+------------------------------------------------------------
+CONTEXT : oh
+TARGET  : yes
+PRED    : yes
+------------------------------------------------------------
+CONTEXT : the city expects the higher <UNK> house hotel and apartment house fees to bring in an additional a
+TARGET  : city expects the higher <UNK> house hotel and apartment house fees to bring in an additional a year
+PRED    : <UNK> was to <UNK> <UNK> of in <UNK> <UNK> <UNK> and are the the the <UNK> <UNK> <UNK>
+------------------------------------------------------------
+CONTEXT : he has served as a border patrolman and was in the signal corps of the us
+TARGET  : has served as a border patrolman and was in the signal corps of the us army
+PRED    : was been as a <UNK> of <UNK> <UNK> <UNK> the <UNK> for to the <UNK> <UNK>
+------------------------------------------------------------
+CONTEXT : when governor al smith offered new york national guard planes to fly the mail in and out of the state it seemed a likely temporary solution <UNK> <UNK> <UNK> and that at <UNK>
+TARGET  : governor al smith offered new york national guard planes to fly the mail in and out of the state it seemed a likely temporary solution <UNK> <UNK> <UNK> and that at <UNK> too
+PRED    : the was <UNK> <UNK> the york city <UNK> against to the the <UNK> to the <UNK> of the <UNK> of was to <UNK> to <UNK> to to <UNK> <UNK> <UNK> <UNK> the <UNK>
+------------------------------------------------------------
+CONTEXT : he is prone to <UNK> <UNK> induced by the playing of the
+TARGET  : is prone to <UNK> <UNK> induced by the playing of the <UNK>
+PRED    : was a to <UNK> the and <UNK> the <UNK> of the <UNK>
+------------------------------------------------------------
+CONTEXT : for the mice we restrict attention to <UNK> of eight
+TARGET  : the mice we restrict attention to <UNK> of eight af
+PRED    : the <UNK> with have the to the the the million
+------------------------------------------------------------
+CONTEXT : take them i
+TARGET  : them i said
+PRED    : the in know
+------------------------------------------------------------
+CONTEXT : arch the back <UNK> to make a
+TARGET  : the back <UNK> to make a bridge
+PRED    : <UNK> <UNK> of of the a <UNK>
+------------------------------------------------------------
+CONTEXT : we may say that his problem was <UNK> but that he refused
+TARGET  : may say that his problem was <UNK> but that he refused treatment
+PRED    : are be that the <UNK> is not and the is was to
+------------------------------------------------------------
+CONTEXT : any such reference will make the index word or electronic switch <UNK> at the end of this
+TARGET  : such reference will make the index word or electronic switch <UNK> at the end of this pass
+PRED    : <UNK> <UNK> is be a <UNK> word or <UNK> switch is or the same of the <UNK>
+------------------------------------------------------------
+CONTEXT : i put <UNK> on the payroll because he promised to get my firm the <UNK> account at navy <UNK> stein
+TARGET  : put <UNK> on the payroll because he promised to get my firm the <UNK> account at navy <UNK> stein said
+PRED    : dont the and the <UNK> of of was to <UNK> a <UNK> and <UNK> of of the and and to
+------------------------------------------------------------
+CONTEXT : mahayana had gods and magic a <UNK> heavens and <UNK> and <UNK> <UNK> priests monks and <UNK> all of whom <UNK> power over souls in the other
+TARGET  : had gods and magic a <UNK> heavens and <UNK> and <UNK> <UNK> priests monks and <UNK> all of whom <UNK> power over souls in the other world
+PRED    : buddhism been sake <UNK> in <UNK> <UNK> that <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> the the were had was the were the <UNK> side
+------------------------------------------------------------
+CONTEXT : the <UNK> of protestantism to social differences stems from the peculiar role of the new religious style in middleclass life where the congregation is a vehicle of social and economic group identity and must conform therefore to the principle of economic
+TARGET  : <UNK> of protestantism to social differences stems from the peculiar role of the new religious style in middleclass life where the congregation is a vehicle of social and economic group identity and must conform therefore to the principle of economic integration
+PRED    : <UNK> <UNK> the is the <UNK> in from the <UNK> <UNK> of the <UNK> york life of the people the the <UNK> is the <UNK> of the security <UNK> development of and the be to to the <UNK> of the integration
+------------------------------------------------------------
+CONTEXT : <UNK> knew all about
+TARGET  : knew all about <UNK>
+PRED    : <UNK> that the the
+------------------------------------------------------------
+CONTEXT : sometimes he woke up in the middle of the night thinking of ann and then could not get back to
+TARGET  : he woke up in the middle of the night thinking of ann and then could not get back to sleep
+PRED    : the was up the the <UNK> of the <UNK> and of the <UNK> <UNK> he not be a to the
+------------------------------------------------------------
+CONTEXT : solid brick buildings painted dazzling white large domes and tall picturesque palms stretched as far as the eye could see while the <UNK> and harbor were filled with <UNK> sailing
+TARGET  : brick buildings painted dazzling white large domes and tall picturesque palms stretched as far as the eye could see while the <UNK> and harbor were filled with <UNK> sailing ships
+PRED    : <UNK> and and <UNK> <UNK> <UNK> <UNK> and <UNK> <UNK> <UNK> and a a as the <UNK> was be the the <UNK> of the the <UNK> with the <UNK> <UNK>
+------------------------------------------------------------
+CONTEXT : keeping <UNK>
+TARGET  : <UNK> quiet
+PRED    : the <UNK>
+------------------------------------------------------------
+CONTEXT : the <UNK>
+TARGET  : <UNK> type
+PRED    : <UNK> <UNK>
+------------------------------------------------------------
+CONTEXT : but dominant in the sense that every other objective no matter how worthy <UNK> must <UNK> to
+TARGET  : dominant in the sense that every other objective no matter how worthy <UNK> must <UNK> to it
+PRED    : the stress the <UNK> of the <UNK> <UNK> is one how to of is be the the
+------------------------------------------------------------
+CONTEXT : it may be true that pool lighting <UNK> an evening scene but lights also attract all the insect life for miles
+TARGET  : may be true that pool lighting <UNK> an evening scene but lights also attract all the insect life for miles around
+PRED    : is be a that the is the the <UNK> of for it in <UNK> the the <UNK> and of the away
+------------------------------------------------------------
+CONTEXT : there was much shouting and
+TARGET  : was much shouting and screaming
+PRED    : is no more and <UNK>
+------------------------------------------------------------
+CONTEXT : the placement of your pool however will not of itself solve the two major problems of pool <UNK> those that involve your social life and those <UNK> to
+TARGET  : placement of your pool however will not of itself solve the two major problems of pool <UNK> those that involve your social life and those <UNK> to safety
+PRED    : <UNK> of the <UNK> is is be be the a the <UNK> of areas of the and and who are the <UNK> and in the who <UNK> the
+------------------------------------------------------------
+CONTEXT : in working with these patients the therapist eventually gets to do some at least private <UNK> over of the possible meaning of a <UNK> or the passage of <UNK> not only because he is reduced to this for lack of anything else to analyze but also because he learns that even these <UNK> sounds constitute forms of communication in which from time to time quite different things are being said long before the patient can become sufficiently aware of these as distinct feelings and concepts to say them in
+TARGET  : working with these patients the therapist eventually gets to do some at least private <UNK> over of the possible meaning of a <UNK> or the passage of <UNK> not only because he is reduced to this for lack of anything else to analyze but also because he learns that even these <UNK> sounds constitute forms of communication in which from time to time quite different things are being said long before the patient can become sufficiently aware of these as distinct feelings and concepts to say them in words
+PRED    : the out the <UNK> <UNK> <UNK> must <UNK> to the the of the one property and the the <UNK> <UNK> of the <UNK> <UNK> <UNK> <UNK> of the <UNK> only the of is not to the <UNK> the of the else in be it also to it is to the the <UNK> the like a of the to the the the to <UNK> and <UNK> as that not <UNK> to ago the <UNK> of be a good of the <UNK> a as of <UNK> of the that to the
+------------------------------------------------------------
+CONTEXT : one effect of the spirited <UNK> of these discussions was to focus attention on practical applications and the necessity of being armed with the facts knowledge of the destructive force of even the <UNK> tactical atomic weapon would have a bearing on judgments as to the <UNK> of its use to defend berlin for
+TARGET  : effect of the spirited <UNK> of these discussions was to focus attention on practical applications and the necessity of being armed with the facts knowledge of the destructive force of even the <UNK> tactical atomic weapon would have a bearing on judgments as to the <UNK> of its use to defend berlin for example
+PRED    : of of the <UNK> <UNK> of the <UNK> are <UNK> be on to the purposes of <UNK> <UNK> of the <UNK> with the <UNK> of of the <UNK> <UNK> of the the <UNK> of <UNK> energy and be been <UNK> down the and a the <UNK> of the <UNK> of the the and the
+------------------------------------------------------------
+CONTEXT : many of us in public relations were <UNK> that richard l <UNK> chose to devote his editorial in the march communications supplement to the merger of the public relations society of america and the american public relations
+TARGET  : of us in public relations were <UNK> that richard l <UNK> chose to devote his editorial in the march communications supplement to the merger of the public relations society of america and the american public relations association
+PRED    : of the have the schools with <UNK> and the <UNK> <UNK> <UNK> a the their <UNK> as the <UNK> of and and the <UNK> of the <UNK> interest with and the and the <UNK> <UNK> education with
+------------------------------------------------------------
+CONTEXT : the term soon became used and applied to all stolen
+TARGET  : term soon became used and applied to all stolen animals
+PRED    : <UNK> <UNK> <UNK> a to <UNK> to the the or
+------------------------------------------------------------
+CONTEXT : brahms sonata in a although also vigorous stood up well under the two artists strong <UNK>
+TARGET  : sonata in a although also vigorous stood up well under the two artists strong <UNK> treatment
+PRED    : was in the <UNK> <UNK> <UNK> <UNK> for to <UNK> the <UNK> <UNK> of <UNK> and
+------------------------------------------------------------
+CONTEXT : i had a drink with the
+TARGET  : had a drink with the <UNK>
+PRED    : dont a <UNK> and a <UNK>
+------------------------------------------------------------
+CONTEXT : i stopped by the
+TARGET  : stopped by the counter
+PRED    : dont at the <UNK>
+------------------------------------------------------------
+CONTEXT : on the one hand the major european nations had to maintain <UNK> each other an emphasis upon sovereignty independence formal equality thus <UNK> for themselves individually an optimal freedom of action to maintain the flexibility of <UNK> that the system required and to avoid anything approaching a repetition of the disastrous <UNK>
+TARGET  : the one hand the major european nations had to maintain <UNK> each other an emphasis upon sovereignty independence formal equality thus <UNK> for themselves individually an optimal freedom of action to maintain the flexibility of <UNK> that the system required and to avoid anything approaching a repetition of the disastrous <UNK> experience
+PRED    : the other hand the <UNK> <UNK> <UNK> were been be the <UNK> of in <UNK> on the to and <UNK> and <UNK> the the to to <UNK> policy of the and the the <UNK> of the <UNK> the <UNK> is for the the the of or <UNK> of the <UNK> will of
+------------------------------------------------------------
+CONTEXT : the first dilemma was the morality of nuclear warfare
+TARGET  : first dilemma was the morality of nuclear warfare itself
+PRED    : <UNK> time of <UNK> <UNK> of the <UNK> is
+------------------------------------------------------------
+CONTEXT : so few answered the question relating to their efforts to <UNK> movable property that the results are
+TARGET  : few answered the question relating to their efforts to <UNK> movable property that the results are <UNK>
+PRED    : i of in <UNK> of to the <UNK> to the the property and the <UNK> are <UNK>
+------------------------------------------------------------
+CONTEXT : maria goes all out as a <UNK> princess who gets <UNK> by a roman big
+TARGET  : goes all out as a <UNK> princess who gets <UNK> by a roman big shot
+PRED    : <UNK> back right of a <UNK> <UNK> <UNK> had the and the <UNK> <UNK> <UNK>
+------------------------------------------------------------
+CONTEXT : sounds like real love owen
+TARGET  : like real love owen said
+PRED    : like a estate for said
+------------------------------------------------------------
+CONTEXT : who
+TARGET  : <UNK>
+PRED    : is
+------------------------------------------------------------
+CONTEXT : hans had his fingers in the kids
+TARGET  : had his fingers in the kids mouth
+PRED    : <UNK> a <UNK> in the <UNK> <UNK>
+------------------------------------------------------------
+CONTEXT : sore feet by <UNK> an herb from the <UNK> <UNK> herb garden or by soaking the feet in a pan of hot water in which two cups of salt had been
+TARGET  : feet by <UNK> an herb from the <UNK> <UNK> herb garden or by soaking the feet in a pan of hot water in which two cups of salt had been dissolved
+PRED    : <UNK> is the <UNK> <UNK> <UNK> the <UNK> <UNK> <UNK> the <UNK> <UNK> the the <UNK> of the <UNK> of <UNK> <UNK> <UNK> the the years had the and been <UNK>
+------------------------------------------------------------
+CONTEXT : that on the immediate horizon if further <UNK> relatively speaking desegregation comes it will result from court orders on suits filed in several <UNK>
+TARGET  : on the immediate horizon if further <UNK> relatively speaking desegregation comes it will result from court orders on suits filed in several <UNK> states
+PRED    : is the <UNK> future the the is is small of is to is be in the order to the and on the months and
+------------------------------------------------------------
+CONTEXT : i dont remember any <UNK> at
+TARGET  : dont remember any <UNK> at all
+PRED    : dont know to way <UNK> the
+------------------------------------------------------------
+CONTEXT : just a brief note of appreciation to vice president johnson and <UNK> <UNK> driver <UNK> <UNK> for providing a <UNK> example of people to people good
+TARGET  : a brief note of appreciation to vice president johnson and <UNK> <UNK> driver <UNK> <UNK> for providing a <UNK> example of people to people good will
+PRED    : as <UNK> <UNK> that the of the president kennedy <UNK> <UNK> <UNK> <UNK> in <UNK> <UNK> the a <UNK> <UNK> of <UNK> who <UNK> who <UNK>
+------------------------------------------------------------
+CONTEXT : he felt <UNK> and
+TARGET  : felt <UNK> and sick
+PRED    : was a and <UNK>
+------------------------------------------------------------
+CONTEXT : it is not an <UNK> to say that the state government has little or no fiscal control over these units of
+TARGET  : is not an <UNK> to say that the state government has little or no fiscal control over these units of government
+PRED    : is not a <UNK> <UNK> <UNK> that the <UNK> of is been more <UNK> one year of the <UNK> of the
+------------------------------------------------------------
+CONTEXT : graduates of this maids school are much in demand and can always find work
+TARGET  : of this maids school are much in demand and can always find work immediately
+PRED    : <UNK> the <UNK> is districts <UNK> more the for the be be a on
+------------------------------------------------------------

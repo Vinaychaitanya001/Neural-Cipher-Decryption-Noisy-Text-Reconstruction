@@ -49,8 +49,8 @@ def tokenize_cipher_line(line):
                 break
     return tokens
 
-# UPDATED: Added split and train_ratio arguments
-def get_dataloader(cipher_path, plain_path, seq_len, batch_size, cipher_vocab=None, plain_vocab=None, split="train", train_ratio=0.8):
+
+def get_dataloader(cipher_path, plain_path, seq_len, batch_size, cipher_vocab=None, plain_vocab=None, split="train", train_ratio=0.8, val_ratio=0.1):
     plain_lines  = read_lines(plain_path)
     cipher_lines = read_lines(cipher_path)
 
@@ -71,14 +71,6 @@ def get_dataloader(cipher_path, plain_path, seq_len, batch_size, cipher_vocab=No
         else:
             skipped_lines += 1
 
-    if split == "train":
-        print(f"Total lines processed:   {min(len(plain_lines), len(cipher_lines))}")
-        print(f"Perfectly aligned lines: {min(len(plain_lines), len(cipher_lines)) - skipped_lines}")
-        print(f"Skipped misaligned:      {skipped_lines}")
-        print(f"Total locked tokens:     {len(all_plain_tokens)}")
-        print(f"-----------------------\n")
-
-    # Vocab is always built on the full text (standard for character-level tasks)
     if cipher_vocab is None or plain_vocab is None:
         plain_vocab,  plain_idx  = build_vocab(set(all_plain_tokens))
         cipher_vocab, cipher_idx = build_vocab(set(all_cipher_tokens))
@@ -91,19 +83,22 @@ def get_dataloader(cipher_path, plain_path, seq_len, batch_size, cipher_vocab=No
 
     chunks = make_chunks(cipher_indices, plain_indices, seq_len)
     
-    # UPDATED: Sequential splitting logic
-    split_index = int(len(chunks) * train_ratio)
+    # CALCULATE STRICT 80/10/10 BOUNDARIES
+    train_idx = int(len(chunks) * train_ratio)
+    val_idx = int(len(chunks) * (train_ratio + val_ratio))
     
     if split == "train":
-        chunks = chunks[:split_index]
+        chunks = chunks[:train_idx]
         is_shuffle = True
-        print(f"Loaded TRAIN split: {len(chunks)} sequences")
-    elif split == "test":
-        chunks = chunks[split_index:]
+        if split == "train": print(f"Loaded TRAIN split: {len(chunks)} sequences")
+    elif split == "val":
+        chunks = chunks[train_idx:val_idx]
+        is_shuffle = False
+        print(f"Loaded VAL split:   {len(chunks)} sequences")
+    else: # split == "test"
+        chunks = chunks[val_idx:]
         is_shuffle = False
         print(f"Loaded TEST split:  {len(chunks)} sequences")
-    else:
-        is_shuffle = False
         
     dataset    = CipherDataset(chunks)
     dataloader = DataLoader(dataset, batch_size=batch_size, shuffle=is_shuffle)

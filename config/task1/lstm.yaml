@@ -4,6 +4,7 @@ data:
   seq_len:     100
   batch_size:  64
   train_ratio: 0.8
+  val_ratio:   0.1
 
 model:
   input_size:  53   
@@ -13,5 +14,8 @@ model:
   embedding_dim: 64
 
 training:
-  epochs: 10
+  epochs: 20
   lr:     0.001
+
+hf_repo_id: "VinayChaitu/inlp-assignment3-models"
+  

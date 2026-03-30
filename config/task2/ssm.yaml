@@ -1,0 +1,31 @@
+dataset:
+  plain_file: "data/plain.txt"
+  max_seq_len: 128
+  min_freq: 2
+  train_ratio: 0.8
+  val_ratio: 0.1
+  random_seed: 42
+
+model:
+  vocab_size_limit: 10000
+  emb_dim: 256
+  hidden_dim: 256
+  num_layers: 4
+  dropout: 0.15
+  d_state: 32
+
+training:
+  learning_rate: 0.001
+  weight_decay: 0.01
+  batch_size: 64
+  grad_clip: 1.0
+  num_epochs: 20
+  patience: 10
+  warmup_steps: 500
+  label_smoothing: 0.1
+
+wandb:
+  wandb_project: "INLP_Assignment3"
+  wandb_run_name: "task2_ssm_v2"
+
+hf_repo_id: "VinayChaitu/inlp-assignment3-models"

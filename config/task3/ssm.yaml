@@ -1,0 +1,35 @@
+decryption:
+  model_type: "lstm"
+  model_path: "outputs/models/lstm_model.pt"
+  vocab_path: "outputs/models/lstm_vocab.pkl"
+  hf_repo_id: "VinayChaitu/inlp-assignment3-models"
+  seq_len: 100
+  hidden_size: 512
+  num_layers: 2
+  embedding_dim: 64
+
+language_model:
+  model_type: "ssm"
+  model_path: "outputs/models/ssm_model.pt"
+  vocab_path: "outputs/models/ssm_vocab.pkl"
+  config_path: "config/task2/ssm.yaml"
+  hf_repo_id: "VinayChaitu/inlp-assignment3-models"
+
+data:
+  plain_path: "data/plain.txt"
+  cipher_files:
+    - "data/cipher_01.txt"
+    - "data/cipher_02.txt"
+    - "data/cipher_03.txt"
+    - "data/cipher_04.txt"
+  batch_size: 64
+
+correction:
+  beam_width: 5
+  lm_weight: 0.3
+  top_k: 20
+  max_edit_dist: 3
+
+output:
+  results_file: "outputs/results/task3_ssm.txt"
+  plot_file: "outputs/plots/task3_ssm_comparison.png"

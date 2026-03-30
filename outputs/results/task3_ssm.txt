@@ -1,0 +1,431 @@
+TASK 3: ERROR CORRECTION PIPELINE (SSM)
+======================================================================
+
+CIPHER FILE: data/cipher_01.txt (Noise Level: 01)
+----------------------------------------------------------------------
+
+  DECRYPTION ONLY:
+    Char Accuracy  : 59.02%
+    Word Accuracy  : 30.35%
+    Levenshtein    : 45.76
+    BLEU           : 0.0493
+    ROUGE-L        : 0.3058
+
+  DECRYPTION + SSM CORRECTION:
+    Char Accuracy  : 60.08%
+    Word Accuracy  : 40.56%
+    Levenshtein    : 44.63
+    BLEU           : 0.1372
+    ROUGE-L        : 0.4131
+
+  IMPROVEMENT:
+    Char Accuracy  : +1.06%
+    Word Accuracy  : +10.21%
+    BLEU           : +0.0878
+
+  SAMPLE PREDICTIONS (first 20):
+  ------------------------------------------------------------------
+  PLAIN     : I looked over their faces and felt a twinge they all looked so much more knowing than I
+  DECRYPTED : I worsed over their fauIo oki nsae i dhkphw ywgc pts amtndt tr chto phpo raceneh aoeo I
+  CORRECTED : I worked over their faces kid said i dhkphw ywgc its attend or into phil raceneh does I
+  ------------------------------------------------------------------
+  PLAIN     : For something clearly has gone very very seriously wrong in SovietChinese relations which were never easy and have now d
+  DECRYPTED : For something clearly haa gone sery very seriouscy wrong in SioietBincsra aeeirtoti ohets lhee aeCew tort ter aose aod t
+  CORRECTED : For something clearly had gone here very seriously wrong in SioietBincsra aeeirtoti ahead when faces that the rose and t
+  ------------------------------------------------------------------
+  PLAIN     : Johnny Ray at the same L R has something to cry about
+  DECRYPTED : Mohney Ray at the same L C wrs iongtdinN to thi aaaoi
+  CORRECTED : Monkey Ray at the same L C was iongtdinN to the aaaoi
+  ------------------------------------------------------------------
+  PLAIN     : The best evidence is that he received a monthly wage of about very good money in an era when top hands worked for and fo
+  DECRYPTED : The best evMrcain tr ngtc dt mowrctim d gedswnr dhom bb peclu tctu aorm dsbmu is ii tat Mher aos ohoeh aereee tht tet th
+  CORRECTED : The best evMrcain jr ngtc do mowrctim d gedswnr from by peace acts form dsbmu is in was Here too ohoeh aereee the set th
+  ------------------------------------------------------------------
+  PLAIN     : Palfreys autobiography contains a melodramatic account of two perilous days spent among the planters of Attakapas many o
+  DECRYPTED : Palpeecs aotobiograniy wentatie t relodsnitali benense an thi aeoieeng tode antei aoeee the aoeeeedt ta AShsaerot thsn a
+  CORRECTED : Palfreys aotobiograniy wentatie t relodsnitali defense an thi aeoieeng made after greek the aoeeeedt to AShsaerot that a
+  ------------------------------------------------------------------
+  PLAIN     : Of course her benevolence was limited to those who could afford it but then there is a limit to what one person can do
+  DECRYPTED : Of nolrse her benbfoleive waa limited to those weo couln wwford it Mut then therr fi a fisre oo thle tho aeteet aor to
+  CORRECTED : Of course her benbfoleive was limited to those weo would before it But then there fi a fight of that the extent for to
+  ------------------------------------------------------------------
+  PLAIN     : All grades of management seek more resounding titles and incomes because of social pressures
+  DECRYPTED : All grades of tanagefent sLey lore resBefdkum nejsbs Rte adgbimp lpblloI ie ssskyc aelamtsio
+  CORRECTED : All grades of management sale more resBefdkum nejsbs Art adgbimp lpblloI ie ssskyc aelamtsio
+  ------------------------------------------------------------------
+  PLAIN     : the Briton Stirling Moss one of the greatest virtuosi of all time believes that ultrafast roadcircuit driving is an art 
+  DECRYPTED : the Briton Stirling Moss one of the greatkts nittsoin of ala time beeinter that asiretetd aoetsieQnle tostren an to thr 
+  CORRECTED : the Bottom Shipping Moss one of the greatest nittsoin of ala time beeinter that asiretetd aoetsieQnle tostren an to the 
+  ------------------------------------------------------------------
+  PLAIN     : And he could no longer think of facesaving of honor but only of escape
+  DECRYPTED : And he coupd no longer tMlvh pr wekoiaptye it mmcJo fea toal ta tatatl
+  CORRECTED : And he would no longer solve pr wekoiaptye it mmcJo fea road la cattle
+  ------------------------------------------------------------------
+  PLAIN     : Whats your motive
+  DECRYPTED : Whats your nytisw
+  CORRECTED : Whats your nation
+  ------------------------------------------------------------------
+  PLAIN     : in Medfield perhaps twentyfive less not all of it paid by Thayer who could charge off one room on his expense account
+  DECRYPTED : er Aeriontn wnstein toeeetesed tote tht tot te to aalt th TerkFi irl bouee toatng the aoe maat oe the aarerte tndeset
+  CORRECTED : or Aeriontn instead toeeetesed both the for to to call th TerkFi are about toatng the one made of the parents tndeset
+  ------------------------------------------------------------------
+  PLAIN     : The rustling problem was by no means solved
+  DECRYPTED : The rustlioI hHgggal vgs ab ik ypanc hlynud
+  CORRECTED : The rustlioI hHgggal vgs ab in frank hlynud
+  ------------------------------------------------------------------
+  PLAIN     : A chance remark about Lenins sealed train brought the rejoinder that this was a myth akin to George Washingtons cherry t
+  DECRYPTED : A chance reqyre about Lenins sealed train brouGSt nnp ghvowihev vvjy hhce ket D myle sosi dh ruPimn Wersentnnio wnoeen t
+  CORRECTED : A chance before about Behind sealed train brought nnp ghvowihev vvjy once hat D myra some de ruPimn Wersentnnio wnoeen t
+  ------------------------------------------------------------------
+  PLAIN     : Blueprints for doubling the CDCs present enrollment
+  DECRYPTED : Boutennnts ind aoeienin toe NSHc iiotuet tEogrrrgit
+  CORRECTED : Boutennnts and aoeienin toe Shed iiotuet tEogrrrgit
+  ------------------------------------------------------------------
+  PLAIN     : Lousy Reactionary bastards been tryin to fuck up the Program for months
+  DECRYPTED : Lousg Seactyuiari Tatharis tetn toein tn faat wn the Drenthn oor modhhh
+  CORRECTED : House Seactyuiari Tatharis been their on face in the Drenthn for months
+  ------------------------------------------------------------------
+  PLAIN     : There are legitimate reasons for differences of opinion among the assessors as a whole and among the public officials in
+  DECRYPTED : There aMe legitimate reasons foF nafferencdn of opinion arong tne aVmasserN aa a loerr nus erddo wfs toeeet ofrneeeee to
+  CORRECTED : There aMe legitimate reasons for nafferencdn of opinion among the aVmasserN as a lower use erddo was toeeet ofrneeeee to
+  ------------------------------------------------------------------
+  PLAIN     : The first witness Moses Winston Mardis Michigan Av a real estate agent and former bail bondsman took the stand after ope
+  DECRYPTED : The first witness Moses Banston MavNin Aeuktlrr Ka c roxa nsfyev eyrom gor udtydt boag eaemelus Aehe ahr ahaee ooeee tot
+  CORRECTED : The first witness Moses Banston Having Aeuktlrr Ka c rome nsfyev eyrom for udtydt bond eaemelus Head the there ooeee tot
+  ------------------------------------------------------------------
+  PLAIN     : Admitting that main streets and the central business district should have priority the Councilman said it is also essent
+  DECRYPTED : Adritiang thDu aaor trkdeve vhe oxf uuaoemt rhcaknat sivartcm droneo ipnt ateonita fhe UontiTofiv rrtn an ah thee aoeert
+  CORRECTED : Additions that laos trkdeve the off uuaoemt rhcaknat sivartcm droneo into ateonita the UontiTofiv part an ah thee aoeert
+  ------------------------------------------------------------------
+  PLAIN     : It would present a forum for them in almost every community
+  DECRYPTED : It woumd presunt a fsGey wAm hlha cw mbrnir onnyi losruepro
+  CORRECTED : It could results a anger was hand co mbrnir honey losruepro
+  ------------------------------------------------------------------
+  PLAIN     : No one can deny that these back door admissions to membership provisions have been seriously abused nor that they have n
+  DECRYPTED : No ene San deny that thewe back door admiskions ot ceooersiiv tytoisions sare aoae ceFreutal toetio eet asut ther tooe a
+  CORRECTED : No one San deny that there back door admiskions it ceooersiiv tytoisions here coal ceFreutal toetio set past them soon h
+  ------------------------------------------------------------------
+
+======================================================================
+
+CIPHER FILE: data/cipher_02.txt (Noise Level: 02)
+----------------------------------------------------------------------
+
+  DECRYPTION ONLY:
+    Char Accuracy  : 50.47%
+    Word Accuracy  : 20.84%
+    Levenshtein    : 53.08
+    BLEU           : 0.0075
+    ROUGE-L        : 0.2115
+
+  DECRYPTION + SSM CORRECTION:
+    Char Accuracy  : 51.55%
+    Word Accuracy  : 29.95%
+    Levenshtein    : 51.93
+    BLEU           : 0.0531
+    ROUGE-L        : 0.3100
+
+  IMPROVEMENT:
+    Char Accuracy  : +1.08%
+    Word Accuracy  : +9.10%
+    BLEU           : +0.0456
+
+  SAMPLE PREDICTIONS (first 20):
+  ------------------------------------------------------------------
+  PLAIN     : I looked over their faces and felt a twinge they all looked so much more knowing than I
+  DECRYPTED : I wooseH crbw thsfe plijt lhi oOee a dtefra adry nre ewomsf de shop fith aecenon thee I
+  CORRECTED : I closed crbw their alive his does a dtefra lady are ewomsf de shop with section thee I
+  ------------------------------------------------------------------
+  PLAIN     : For something clearly has gone very very seriously wrong in SovietChinese relations which were never easy and have now d
+  DECRYPTED : For something clkrwey his gony vTes pyec sorioudly wrovy in SioietCanoost fondttene ondti ande thoee thee and tnee tot t
+  CORRECTED : For something clkrwey his goal eyes eyes seriously wrote in SioietCanoost fondttene ondti made those thee and free too t
+  ------------------------------------------------------------------
+  PLAIN     : Johnny Ray at the same L R has something to cry about
+  DECRYPTED : Mohney Ray at tue sari w C han iobegslon to slo aoiet
+  CORRECTED : Monkey Ray at the park w C han iobegslon to los chief
+  ------------------------------------------------------------------
+  PLAIN     : The best evidence is that he received a monthly wage of about very good money in an era when top hands worked for and fo
+  DECRYPTED : The best evadenrL ic mhau he receivMa f cifpikr hhuk iw pgeti ntan myim ooant ho ov iel wnCa wnr dhmBr aoreen tne tha te
+  CORRECTED : The best evidence in that he received f cifpikr hung it peter than myim board to of iel once own dhmBr aoreen the the th
+  ------------------------------------------------------------------
+  PLAIN     : Palfreys autobiography contains a melodramatic account of two perilous days spent among the planters of Attakapas many o
+  DECRYPTED : Palpeecs aotobifKratit wonttiee a reledasiCaae dognlst ae ths oeoreete toer tfthr theet ahe aentntit ta Coeiedann ahre t
+  CORRECTED : Palfreys aotobifKratit wonttiee a reledasiCaae dognlst as the oeoreete over their their and aentntit to Coeiedann here t
+  ------------------------------------------------------------------
+  PLAIN     : Of course her benevolence was limited to those who could afford it but then there is a limit to what one person can do
+  DECRYPTED : Of shujse her Meerjolence was limilsd ea those who could Mfwora it dMa dale there ii t fomte ai thle tho ahatet aot ta
+  CORRECTED : Of course her Meerjolence was similar ea those who could Afford it may salt there in t found as that the latest for to
+  ------------------------------------------------------------------
+  PLAIN     : All grades of management seek more resounding titles and incomes because of social pressures
+  DECRYPTED : All grades of owxagyment seek lonw sesouhdAem ewbdvu lwi juxeyKr heyyhip do yubnen shibelass
+  CORRECTED : All grades of owxagyment seek long sesouhdAem ewbdvu lwi juxeyKr heyyhip do yubnen shibelass
+  ------------------------------------------------------------------
+  PLAIN     : the Briton Stirling Moss one of the greatest virtuosi of all time believes that ultrafast roadcircuit driving is an art 
+  DECRYPTED : the Bfaton Stirvikg Tecs one of the greptest niogrobs of all time Cuoiever that anirheHsw gocunhyylTe tomtnri tH or ahe 
+  CORRECTED : the Bottom Stirvikg Team one of the greatest niogrobs of all time Cuoiever that anirheHsw gocunhyylTe tomtnri tH or the 
+  ------------------------------------------------------------------
+  PLAIN     : And he could no longer think of facesaving of honor but only of escape
+  DECRYPTED : And he coeld no loxker think of facalaviFs ih aspsu brr tyrm eh martsd
+  CORRECTED : And he could no longer think of facalaviFs in asked brr form eh martin
+  ------------------------------------------------------------------
+  PLAIN     : Whats your motive
+  DECRYPTED : Whats yhaV motisw
+  CORRECTED : Whats that motive
+  ------------------------------------------------------------------
+  PLAIN     : in Medfield perhaps twentyfive less not all of it paid by Thayer who could charge off one room on his expense account
+  DECRYPTED : er Aeritatn ooseein toeeetesed tote ahr Mee Sa wo teLe is Seiler tai bhree aoteMa let tna ilee wn oLe aarerte tndeeeF
+  CORRECTED : or American ooseein toeeetesed both ahr Are So to felt is Either sam bhree aoteMa let the feel in one aarerte tndeeeF
+  ------------------------------------------------------------------
+  PLAIN     : The rustling problem was by no means solved
+  DECRYPTED : The ruwtltng pyoblem was bo no means chbtAa
+  CORRECTED : The ruwtltng problem was no no means chbtAa
+  ------------------------------------------------------------------
+  PLAIN     : A chance remark about Lenins sealed train brought the rejoinder that this was a myth akin to George Washingtons cherry t
+  DECRYPTED : A ceance nehyrk dmfOt Hterps nAosdw lhspd odmsGac fop svpuagtma mxMa hhcu hop o dufb btre yr bQeter tngtdegdnse tndeen o
+  CORRECTED : A change nehyrk dmfOt Hterps nAosdw lhspd odmsGac for svpuagtma made hhcu who o dust more jr better tngtdegdnse tndeen s
+  ------------------------------------------------------------------
+  PLAIN     : Blueprints for doubling the CDCs present enrollment
+  DECRYPTED : Boutennnts ind toeitnnd tor PBHg aarlogt toneieeseF
+  CORRECTED : Boutennnts and toeitnnd for PBHg aarlogt toneieeseF
+  ------------------------------------------------------------------
+  PLAIN     : Lousy Reactionary bastards been tryin to fuck up the Program for months
+  DECRYPTED : Lousg SVautionary tneoarys beep tryil tC fusc ip the catcram fos tochop
+  CORRECTED : House SVautionary tneoarys been civil to just in the natural for tochop
+  ------------------------------------------------------------------
+  PLAIN     : There are legitimate reasons for differences of opinion among the assessors as a whole and among the public officials in
+  DECRYPTED : There are Regigimife reaskng for dvffubences of opilden aohne ihe Susestnar to a chare sod tnteg the theree ahaengieg th
+  CORRECTED : There are Regigimife reasons for dvffubences of opinion money the Susestnar to a sharp son after the degree ahaengieg th
+  ------------------------------------------------------------------
+  PLAIN     : The first witness Moses Winston Mardis Michigan Av a real estate agent and former bail bondsman took the stand after ope
+  DECRYPTED : The firsi wstness Mosew Iiboton Mardis Mikbigan AC a real cotale auent and aoreie cpie noneirel toar ahe peneL fosee aau
+  CORRECTED : The first wstness Moved Iiboton Harris Mikbigan As a real bottle agent and agreed died noneirel coat the henry fosee aau
+  ------------------------------------------------------------------
+  PLAIN     : Admitting that main streets and the central business district should have priority the Councilman said it is also essent
+  DECRYPTED : Adritiang that main sfeiets aIf the centual busnudes duakrice incluh taee trhonets the Taneeentnt antn ax sL anen aoteee
+  CORRECTED : Additions that main streets aid the general busnudes duakrice inches free trhonets the Taneeentnt into at so then aoteee
+  ------------------------------------------------------------------
+  PLAIN     : It would present a forum for them in almost every community
+  DECRYPTED : It would pnepnst a forni fhr thym in adnrst every cpltsoiml
+  CORRECTED : It would pnepnst a forni for that in august every cpltsoiml
+  ------------------------------------------------------------------
+  PLAIN     : No one can deny that these back door admissions to membership provisions have been seriously abused nor that they have n
+  DECRYPTED : No one can Ieny bhat nhsse baOf aink chnmfbeotc om bibywunmem aoldwasebe cons davs sutosenee wasale eet asoe ther tode a
+  CORRECTED : No one can Deny that these back mind chnmfbeotc or bibywunmem aoldwasebe come days sutosenee easily set some they made t
+  ------------------------------------------------------------------
+
+======================================================================
+
+CIPHER FILE: data/cipher_03.txt (Noise Level: 03)
+----------------------------------------------------------------------
+
+  DECRYPTION ONLY:
+    Char Accuracy  : 44.56%
+    Word Accuracy  : 16.35%
+    Levenshtein    : 58.62
+    BLEU           : 0.0028
+    ROUGE-L        : 0.1663
+
+  DECRYPTION + SSM CORRECTION:
+    Char Accuracy  : 45.47%
+    Word Accuracy  : 23.63%
+    Levenshtein    : 57.63
+    BLEU           : 0.0220
+    ROUGE-L        : 0.2475
+
+  IMPROVEMENT:
+    Char Accuracy  : +0.91%
+    Word Accuracy  : +7.28%
+    BLEU           : +0.0192
+
+  SAMPLE PREDICTIONS (first 20):
+  ------------------------------------------------------------------
+  PLAIN     : I looked over their faces and felt a twinge they all looked so much more knowing than I
+  DECRYPTED : I Biiics over teeir fruLL mto slka p phnipw amgc evs sumead mm bumr chpA hyesndq wmfv H
+  CORRECTED : I Biiics over their could too slka p phnipw came evs seemed mm bumr chpA hyesndq wmfv H
+  ------------------------------------------------------------------
+  PLAIN     : For something clearly has gone very very seriously wrong in SovietChinese relations which were never easy and have now d
+  DECRYPTED : For fomaOhlnw ppeaeci hes aing oass pert thrttnett aiLig bn ahaolrBrpfsra soiietiog onere anee toMuy toee aet toee the t
+  CORRECTED : For fomaOhlnw ppeaeci hes long ones here thrttnett again in ahaolrBrpfsra soiietiog there been comes took set does the t
+  ------------------------------------------------------------------
+  PLAIN     : Johnny Ray at the same L R has something to cry about
+  DECRYPTED : Mohney Mad at thF saiJ B w aae iaIIfglgn al ahe aoree
+  CORRECTED : Monkey Mad at the said B w has iaIIfglgn al the three
+  ------------------------------------------------------------------
+  PLAIN     : The best evidence is that he received a monthly wage of about very good money in an era when top hands worked for and fo
+  DECRYPTED : The besh ihTYycas Ss mhGc sn armivnas d hovponp bopl li mpome hirc poTS prlse iv mi pnz bukF bec sifee tooeeW aor tho th
+  CORRECTED : The beat ihTYycas Is mhGc in armivnas d hovponp bond li comes high both price if mr pnz bukF bec since tooeeW for the th
+  ------------------------------------------------------------------
+  PLAIN     : Palfreys autobiography contains a melodramatic account of two perilous days spent among the planters of Attakapas many o
+  DECRYPTED : Palpeecs anuoffoupaney wfstinge a rledusianten aoterie an tet eoaieisi aore teCva fPmti sre Moacigen ta CConentan aose t
+  CORRECTED : Palfreys anuoffoupaney wfstinge a rledusianten aoterie an set eoaieisi more teCva fPmti the Moacigen to CConentan rose t
+  ------------------------------------------------------------------
+  PLAIN     : Of course her benevolence was limited to those who could afford it but then there is a limit to what one person can do
+  DECRYPTED : Of cruxpe her berevoaewIc tbl klkmkli ou Ntese hrn aeukr jhinnu po mrf cEae anomF di h toacl oa thte toe peoern aor th
+  CORRECTED : Of cruxpe her berevoaewIc tbl klkmkli on These men aeukr things to mrs head anomF di h beach of that toe person for th
+  ------------------------------------------------------------------
+  PLAIN     : All grades of management seek more resounding titles and incomes because of social pressures
+  DECRYPTED : All grades of eauYdjkent nehN llai alnmdsdmas bDhcue ahs oosoneJ ieoreda ca ialowi enHhlnsee
+  CORRECTED : All grades of eauYdjkent john clay alnmdsdmas bDhcue the colonel ieoreda co ialowi enHhlnsee
+  ------------------------------------------------------------------
+  PLAIN     : the Briton Stirling Moss one of the greatest virtuosi of all time believes that ultrafast roadcircuit driving is an art 
+  DECRYPTED : the IritoS pOicling Eoss one of rme breapgts niolutsi af ali anLe owpDaltn jofd hohjtoMhe bdrgeyuoMce tomellt an th the 
+  CORRECTED : the Editor pOicling Eoss one of men breapgts niolutsi af all anLe owpDaltn john hohjtoMhe bdrgeyuoMce tomellt an th the 
+  ------------------------------------------------------------------
+  PLAIN     : And he could no longer think of facesaving of honor but only of escape
+  DECRYPTED : And hk csVnc yo bonows lelhi Io irvmiaermi bl eocno exR oosi tu saattl
+  CORRECTED : And hk since go bodies cells To irvmiaermi by local exR rose tu cattle
+  ------------------------------------------------------------------
+  PLAIN     : Whats your motive
+  DECRYPTED : Whats ttur ceThdo
+  CORRECTED : Whats your method
+  ------------------------------------------------------------------
+  PLAIN     : in Medfield perhaps twentyfive less not all of it paid by Thayer who could charge off one room on his expense account
+  DECRYPTED : er Aereeaae wnutrAV lLyspFomem rqdb feo mav mv wd glns br Gofflc IeP aueec frcpla whr tre aolt ae the aHcpter inreors
+  CORRECTED : or Aereeaae wnutrAV lLyspFomem rqdb feb may mr we glns or Office New aueec frcpla her the told at the shelter fingers
+  ------------------------------------------------------------------
+  PLAIN     : The rustling problem was by no means solved
+  DECRYPTED : The rustYlvi profhfv was bc lo memcc itdeed
+  CORRECTED : The rustYlvi profhfv was bc lo memcc itself
+  ------------------------------------------------------------------
+  PLAIN     : A chance remark about Lenins sealed train brought the rejoinder that this was a myth akin to George Washingtons cherry t
+  DECRYPTED : A chance rnmaek aMous Beedns seaGta cowoa ttesedl itc ntlstnnFy dodC wled wnb a uoIy ulcd tw Nadrun WenUfadoast iidous s
+  CORRECTED : A chance rnmaek about Needed season comes ttesedl its ntlstnnFy does died wnb a soil full to Nadrun WenUfadoast iidous s
+  ------------------------------------------------------------------
+  PLAIN     : Blueprints for doubling the CDCs present enrollment
+  DECRYPTED : Boutennnts inr thKhttio poe AeAa aodenLp sttgoIvtfi
+  CORRECTED : Boutennnts war thKhttio per Head aodenLp sttgoIvtfi
+  ------------------------------------------------------------------
+  PLAIN     : Lousy Reactionary bastards been tryin to fuck up the Program for months
+  DECRYPTED : Lousg SeactRuarsn ootthner tien aoere to thtt ao the sOpgthe oot theett
+  CORRECTED : House SeactRuarsn ootthner then where to this as the sOpgthe set street
+  ------------------------------------------------------------------
+  PLAIN     : There are legitimate reasons for differences of opinion among the assessors as a whole and among the public officials in
+  DECRYPTED : There aMe pMsmoctode mestest hhy petieeeeddR so NoCeito aathi ioa frsnersLa da p Phcio yeP spllt otc aeenei afeeteoti to
+  CORRECTED : There are pMsmoctode mestest hhy petieeeeddR so NoCeito death ioa frsnersLa da p Phcio yeP cells not aeenei afeeteoti to
+  ------------------------------------------------------------------
+  PLAIN     : The first witness Moses Winston Mardis Michigan Av a real estate agent and former bail bondsman took the stand after ope
+  DECRYPTED : The first widsyss MBhes Mhncion Mardis MichicnD Sh e lerv hioeoa tTene tse toAomp rSpe eAaOtcty arae ahe seaee onree aht
+  CORRECTED : The first widsyss Comes Million Martin MichicnD So e leaf hioeoa these its toAomp type eAaOtcty gray the seven three aht
+  ------------------------------------------------------------------
+  PLAIN     : Admitting that main streets and the central business district should have priority the Councilman said it is also essent
+  DECRYPTED : Adritiang ahvo main strecss agm tya cesSmcc pslreFth vtCpkhte oisded hhen thelShml saK BodasudIyu mrtn ao aF anee tonees
+  CORRECTED : Additions ahvo main streets are tya cesSmcc pslreFth vtCpkhte oisded then thelShml sam BodasudIyu mrtn as aF feed tonees
+  ------------------------------------------------------------------
+  PLAIN     : It would present a forum for them in almost every community
+  DECRYPTED : It tlkus udesbnt Y forum for them in anoost evcHn ndmbnpoho
+  CORRECTED : It tlkus udesbnt Y forum for them in august every ndmbnpoho
+  ------------------------------------------------------------------
+  PLAIN     : No one can deny that these back door admissions to membership provisions have been seriously abused nor that they have n
+  DECRYPTED : No Hng can iWay that thtse bnOl dovp suntyMagyt oh hedPMynsin iodeeniedt inRe aflb loxayegiq iyqhlH eee aAub ewje ytOa b
+  CORRECTED : No Hes can play that there know does suntyMagyt oh hedPMynsin iodeeniedt into aflb loxayegiq iyqhlH one club ewje into w
+  ------------------------------------------------------------------
+
+======================================================================
+
+CIPHER FILE: data/cipher_04.txt (Noise Level: 04)
+----------------------------------------------------------------------
+
+  DECRYPTION ONLY:
+    Char Accuracy  : 40.79%
+    Word Accuracy  : 13.45%
+    Levenshtein    : 61.87
+    BLEU           : 0.0001
+    ROUGE-L        : 0.1376
+
+  DECRYPTION + SSM CORRECTION:
+    Char Accuracy  : 41.49%
+    Word Accuracy  : 19.25%
+    Levenshtein    : 61.03
+    BLEU           : 0.0087
+    ROUGE-L        : 0.2060
+
+  IMPROVEMENT:
+    Char Accuracy  : +0.71%
+    Word Accuracy  : +5.80%
+    BLEU           : +0.0086
+
+  SAMPLE PREDICTIONS (first 20):
+  ------------------------------------------------------------------
+  PLAIN     : I looked over their faces and felt a twinge they all looked so much more knowing than I
+  DECRYPTED : I wsesed oLer treiT hmtya nSs pHoa i sithow ksoc ipc lantee rs rolf dsil aoleYeh somd A
+  CORRECTED : I opened over their empty was whom i sighed also ipc mantle is roll phil aoleYeh some A
+  ------------------------------------------------------------------
+  PLAIN     : For something clearly has gone very very seriously wrong in SovietChinese relations which were never easy and have now d
+  DECRYPTED : For sosatcing colabhy hes tMmn aagk kdgc MiouJdyse oniie ei MrrterBiuroca ssdicinss whakJ aocl merie toee ter aoee tot A
+  CORRECTED : For something colabhy hes tMmn aagk kdgc MiouJdyse oniie et MrrterBiuroca ssdicinss whakJ aocl merie took the does not A
+  ------------------------------------------------------------------
+  PLAIN     : Johnny Ray at the same L R has something to cry about
+  DECRYPTED : Mohney SGc at tFe yaHi B C ara srnleeayh by kov elath
+  CORRECTED : Monkey SGc at the ohio B C are srnleeayh by nov black
+  ------------------------------------------------------------------
+  PLAIN     : The best evidence is that he received a monthly wage of about very good money in an era when top hands worked for and fo
+  DECRYPTED : The voOt eviyvoch ip jsit he receiced a mibndJe iwta ue datyG deyk scfG ghtyt in ro wey tree oia aeuen aorein aTa heo in
+  CORRECTED : The door eviyvoch is jsit he received a mibndJe stay me datyG deep scfG ghtyt in to eye tree oia allen aorein hat the ch
+  ------------------------------------------------------------------
+  PLAIN     : Palfreys autobiography contains a melodramatic account of two perilous days spent among the planters of Attakapas many o
+  DECRYPTED : Palpeecs andunaalWoeit seirsmnd o seTilertscsa ceBerci ah tna aOateOaa true toieh tande tht aHNaClnd th Mantenend ahta t
+  CORRECTED : Palfreys andunaalWoeit seirsmnd o seTilertscsa ceBerci ah the aOateOaa true chief trade the aHNaClnd th Mantenend area i
+  ------------------------------------------------------------------
+  PLAIN     : Of course her benevolence was limited to those who could afford it but then there is a limit to what one person can do
+  DECRYPTED : Of couxbj her benevowsnco eus limNumc yo neIcf rih eoeec eAtluc av tee sarr onaor fs i snnMe ch lsti tha teteen Mil wn
+  CORRECTED : Of course her benevowsnco use limNumc to never rih eoeec eAtluc av the dark favor as i named ch also the better Ill in
+  ------------------------------------------------------------------
+  PLAIN     : All grades of management seek more resounding titles and incomes because of social pressures
+  DECRYPTED : All hIonti de ttePutteny CCrh mean anlUetreia aoveei aot fncnntt aoteres Io tneeee toHoleiie
+  CORRECTED : All hIonti de ttePutteny CCrh mean anlUetreia aoveei for fncnntt entered In tneeee toHoleiie
+  ------------------------------------------------------------------
+  PLAIN     : the Briton Stirling Moss one of the greatest virtuosi of all time believes that ultrafast roadcircuit driving is an art 
+  DECRYPTED : the Britsw Jwiyskyo Sams tne ob the mreatebt pHoalldi ff Pel tage bCoecntP drnh inoniisne aMrditeSfee tostees an ao the 
+  CORRECTED : the Bridge Jwiyskyo Came the on the greatest pHoalldi of Per tage bCoecntP drew inoniisne aMrditeSfee systems an an the 
+  ------------------------------------------------------------------
+  PLAIN     : And he could no longer think of facesaving of honor but only of escape
+  DECRYPTED : And ye coulm no longeY teeny ke dooKseietG ib akeft per cluv lw orOudt
+  CORRECTED : And ye could no longer event he dooKseietG it asked per cluv lw around
+  ------------------------------------------------------------------
+  PLAIN     : Whats your motive
+  DECRYPTED : Whats yoab nybfue
+  CORRECTED : Whats coat nybfue
+  ------------------------------------------------------------------
+  PLAIN     : in Medfield perhaps twentyfive less not all of it paid by Thayer who could charge off one room on his expense account
+  DECRYPTED : er Aerientn wnsteit aoteereedd tott aiP Car sa wa monl if AActtt iEa ifsee wotete Aal won tone te the aarieei theeteo
+  CORRECTED : or Aerientn instead aoteereedd that aiP Car st we many if AActtt ill ifsee notice All won tone me the variety theeteo
+  ------------------------------------------------------------------
+  PLAIN     : The rustling problem was by no means solved
+  DECRYPTED : The ruutliHy gtoCend rsn ui gh abcne jffnbf
+  CORRECTED : The ruutliHy gtoCend mrs up gh about jffnbf
+  ------------------------------------------------------------------
+  PLAIN     : A chance remark about Lenins sealed train brought the rejoinder that this was a myth akin to George Washingtons cherry t
+  DECRYPTED : A cwelyf mrmars qtout IBhinL seatwe trSon teotrwd avl qmbeiirnt eovi msaT cry v ncpk Ordu as FDsgsr tngUfteerse Ceneer C
+  CORRECTED : A cwelyf mrmars about Behind seatwe train teotrwd avl qmbeiirnt over that cry v once Ordu as FDsgsr tngUfteerse Ceneer C
+  ------------------------------------------------------------------
+  PLAIN     : Blueprints for doubling the CDCs present enrollment
+  DECRYPTED : Boutennnts ind aoeeeine tee aQSS arleert todterdtio
+  CORRECTED : Boutennnts and aoeeeine the also arleert todterdtio
+  ------------------------------------------------------------------
+  PLAIN     : Lousy Reactionary bastards been tryin to fuck up the Program for months
+  DECRYPTED : Lousg ceanbhunbry sastaosh benr tryty sW fuck ep trC Hcencay aou ooauhd
+  CORRECTED : House ceanbhunbry sastaosh been empty st back ep trC Hcencay for ooauhd
+  ------------------------------------------------------------------
+  PLAIN     : There are legitimate reasons for differences of opinion among the assessors as a whole and among the public officials in
+  DECRYPTED : There agI hevlxhifat cNsrlin oot nthIsMDhmnr as nneapsa beeer iok CrainrNoo pm t drinl afl srdir afc aeeeei aeJroleta ao
+  CORRECTED : There agI hevlxhifat cNsrlin not nthIsMDhmnr as nneapsa green iok CrainrNoo pm t brief all media off aeeeei aeJroleta at
+  ------------------------------------------------------------------
+  PLAIN     : The first witness Moses Winston Mardis Michigan Av a real estate agent and former bail bondsman took the stand after ope
+  DECRYPTED : The firtM litowal MeOut RlcOhit Mnorme Mopgcvga Hs o dJoW undeei wlMrA gou tThdha Houk cvoploem ottp tom theJo eqnoj yeY
+  CORRECTED : The first litowal About RlcOhit George Mopgcvga Is o flow unless wlMrA you tThdha Home cvoploem both tom chest eqnoj yeY
+  ------------------------------------------------------------------
+  PLAIN     : Admitting that main streets and the central business district should have priority the Councilman said it is also essent
+  DECRYPTED : Adritiang tfat gdin sorrebd anc the cesSchr aspcamns tinsrhit futeor ootF ahlegene tLe BhAogwrRiR meen ae to thtS taQAnp
+  CORRECTED : Additions that pain sorrebd and the cesSchr aspcamns tinsrhit futeor both ahlegene the BhAogwrRiR even as to this taQAnp
+  ------------------------------------------------------------------
+  PLAIN     : It would present a forum for them in almost every community
+  DECRYPTED : It wlulB present H forol for them Hn nlmoRe shnSl obtsngigo
+  CORRECTED : It would present H corps for them In before shnSl obtsngigo
+  ------------------------------------------------------------------
+  PLAIN     : No one can deny that these back door admissions to membership provisions have been seriously abused nor that they have n
+  DECRYPTED : No one nan yxBa tnlm geMac wryc mhvs siCpbkhilt Co MDrlrIaale rtairgttnG yuoe aRan povtGrrOu thrtQr etJ fnPn cotl nlya s
+  CORRECTED : No one can yxBa only geMac very mhvs siCpbkhilt Co MDrlrIaale rtairgttnG does than povtGrrOu thrtQr set fnPn both only s
+  ------------------------------------------------------------------
+
+======================================================================
+
